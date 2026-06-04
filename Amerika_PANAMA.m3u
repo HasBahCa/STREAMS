@@ -1,0 +1,45 @@
+#EXTM3U
+#EXTINF:-1,024. Canal 2 - PAN
+http://45.5.117.182:8000/play/a0em/index.m3u8
+#EXTINF:-1,026. Canal 4 - PAN
+http://45.5.117.182:8000/play/a0iq/index.m3u8
+#EXTINF:-1,Canal 2 - PAN
+http://138.59.177.34:8000/play/a021/index.m3u8
+#EXTINF:-1,Canal 4 - PAN
+http://204.157.251.250:8000/play/a083/index.m3u8
+#EXTINF:-1,Canal 4 - PAN
+http://138.59.177.34:8000/play/a065/index.m3u8
+#EXTINF:-1,Canal 13 - PAN
+http://138.59.177.34:8000/play/a020/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png",Canal Diplomático (720p) [Not 24/7]
+https://vcp.myplaytv.com/canaldiplomatico/canaldiplomatico/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Znd1Ml9.png",Explosión Creativa (720p) [Not 24/7]
+https://vcp.myplaytv.com/explosioncreativa/explosioncreativa/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/fN0Tsr2/glowtv2.png",Glow TV (720p) [Not 24/7]
+https://vcp7.myplaytv.com/glowtv/glowtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lpVZgA4.jpg",Hispania TV (1080p) [Not 24/7]
+https://vcp8.myplaytv.com:1936/hispaniatv/hispaniatv/playlist.m3u8
+#EXTINF:-1,MASTV - PAN
+http://138.59.177.34:8000/play/a03t/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AlY38PN.png",MDA Televisión (720p)
+https://vcp.myplaytv.com/mdatv/mdatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QQBd052.png",Nex TV Canal 21 (1080p)
+https://vcp4.myplaytv.com:1936/nextv/nextv/playlist.m3u8
+#EXTINF:-1,NEXT - PAN
+http://138.59.177.34:8000/play/a03s/index.m3u8
+#EXTINF:-1,Panama
+https://video.wixstatic.com/video/210de2_badd11be3d3d410e85be3ba308bb9306/1080p/mp4/file.mp4
+#EXTINF:-1,SERTV - PAN
+http://138.59.177.34:8000/play/a03d/index.m3u8
+#EXTINF:-1,TCS HD
+https://secure-video.tcsgo.com/tcshd/index.m3u8
+#EXTINF:-1,TCS HD
+https://secure-video.tcsgo.com/tcshd/index360p30_20200822T210827.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Yt6qyjL/trv.png",TRV (480p)
+https://vcp3.myplaytv.com/trv/trv/playlist.m3u8
+#EXTINF:-1,TV  Max - PAN
+http://204.157.251.250:8000/play/a082/index.m3u8
+#EXTINF:-1,TV  Max - PAN
+http://138.59.177.34:8000/play/a064/index.m3u8
+#EXTINF:-1,TVN - PAN | HD
+https://bcovlive-a.akamaihd.net/628aecb4fccb4c52b4f9c8d5cc57fb73/us-west-2/6058004209001/playlist_dvr.m3u8

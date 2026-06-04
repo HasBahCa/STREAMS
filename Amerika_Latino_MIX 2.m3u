@@ -1,0 +1,1439 @@
+#EXTM3U
+#EXTINF:-1,A&E
+http://204.157.251.250:8000/play/a07i/index.m3u8
+#EXTINF:-1,A&E HD
+http://200.59.188.3:8000/play/a00f
+#EXTINF:-1,A&E HD
+http://200.116.199.180:8000/play/a03k
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a06b.png",A&E HD
+http://177.93.41.134:4000/play/a06b/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a01s.png",A&E HD
+http://177.53.153.20:8001/play/a01s/index.m3u8
+#EXTINF:-1,A&E HD
+http://177.234.247.66:8888/play/a006/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0c2.png",Adult Swim
+http://177.53.153.20:8001/play/a0c2/index.m3u8
+#EXTINF:-1,AE Mundo
+http://190.61.43.118:45000/play/a05q
+#EXTINF:-1,AE Mundo
+http://200.59.188.3:8000/play/a078
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0bd.png",AE Mundo
+http://177.93.41.134:4000/play/a0bd/index.m3u8
+#EXTINF:-1,ALBA TV
+http://200.59.188.3:8000/play/a08s
+#EXTINF:-1,AMC HD
+http://200.59.188.3:8000/play/a01y
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a039.png",AMC HD
+http://177.53.153.20:8001/play/a039/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03w.png",America TV HD
+http://177.53.153.20:8001/play/a03w/index.m3u8
+#EXTINF:-1,Animal Planet
+http://204.157.251.250:8000/play/a07l/index.m3u8
+#EXTINF:-1,Animal Planet
+http://190.61.43.118:45000/play/a05r
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0b5.png",Animal Planet
+http://177.93.41.134:4000/play/a0b5/index.m3u8
+#EXTINF:-1,Animal Planet HD
+http://200.59.188.3:8000/play/a029
+#EXTINF:-1,Animal Planet HD
+http://200.116.199.180:8000/play/a04g
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03k.png",Animal Planet HD
+http://177.53.153.20:8001/play/a03k/index.m3u8
+#EXTINF:-1,Antena 3
+http://204.157.251.250:8000/play/a060/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a04n.png",Antena 3 Chile
+http://177.53.153.20:8001/play/a04n/index.m3u8
+#EXTINF:-1,ANTV
+http://200.59.188.3:8000/play/a08p
+#EXTINF:-1,Atres Series
+http://204.157.251.250:8000/play/a066/index.m3u8
+#EXTINF:-1,ATRES SERIES HD
+http://200.59.188.3:8000/play/a015
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02g.png",ATRES SERIES HD
+http://177.53.153.20:8001/play/a02g/index.m3u8
+#EXTINF:-1,ATRES SERIES HD
+http://177.234.247.66:8888/play/a00x/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a00z.png",ATV
+http://177.53.153.20:8001/play/a00z/index.m3u8
+#EXTINF:-1,ATV
+http://177.234.247.66:8888/play/a06e/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0e6.png",ATV + HD
+http://177.53.153.20:8001/play/a0e6/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0ba.png",ATV SUR
+http://177.53.153.20:8001/play/a0ba/index.m3u8
+#EXTINF:-1,Avila TV
+http://200.59.188.3:8000/play/a092
+#EXTINF:-1,AXN
+http://200.59.188.3:8000/play/a03u
+#EXTINF:-1,AXN
+http://190.61.43.118:45000/play/a05g
+#EXTINF:-1,AXN HD
+http://204.157.251.250:8000/play/a08v/index.m3u8
+#EXTINF:-1,AXN HD
+http://200.59.188.3:8000/play/a00i
+#EXTINF:-1,AXN HD
+http://200.116.199.180:8000/play/a03n
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a03z.png",AXN HD
+http://177.93.41.134:4000/play/a03z/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a01v.png",AXN HD
+http://177.53.153.20:8001/play/a01v/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0dg.png",AZ Cinema HD
+http://177.53.153.20:8001/play/a0dg/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0ea.png",AZ Cinema HD M3U
+http://177.53.153.20:8001/play/a0ea/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a091.png",AZ click HD
+http://177.53.153.20:8001/play/a091/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a05n.png",Az Corazon
+http://177.53.153.20:8001/play/a05n/index.m3u8
+#EXTINF:-1,Azmundo
+http://204.157.251.250:8000/play/a07e/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0bm.png",Azmundo
+http://177.53.153.20:8001/play/a0bm/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a078.png",Baby First
+http://177.53.153.20:8001/play/a078/index.m3u8
+#EXTINF:-1,Baby TV
+http://204.157.251.250:8000/play/a05x/index.m3u8
+#EXTINF:-1,Baby TV
+http://190.61.43.118:45000/play/a03r
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a04k.png",Baby TV
+http://177.53.153.20:8001/play/a04k/index.m3u8
+#EXTINF:-1,Baby TV
+http://177.234.247.66:8888/play/a05q/index.m3u8
+#EXTINF:-1,BabyFirst
+http://200.59.188.3:8000/play/a05o
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a060.png",BBC News
+http://177.53.153.20:8001/play/a060/index.m3u8
+#EXTINF:-1,BBC World
+http://177.234.247.66:8888/play/a05w/index.m3u8
+#EXTINF:-1,Bein sports x
+http://200.59.188.3:8000/play/a0cm
+#EXTINF:-1,-Bethel
+http://177.234.247.66:8888/play/a08c/index.m3u8
+#EXTINF:-1,Bjgtjme
+http://200.59.188.3:8000/play/a0c1
+#EXTINF:-1,CableNoticias
+http://200.116.199.180:8000/play/a04y
+#EXTINF:-1,CableNoticias
+http://177.234.247.66:8888/play/a07c/index.m3u8
+#EXTINF:-1,Canal  Capital
+http://177.234.247.66:8888/play/a07n/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0ey.png",Canal 1 HD
+http://177.93.41.134:4000/play/a0ey/index.m3u8
+#EXTINF:-1,Canal 1 HD
+http://177.234.247.66:8888/play/a02n/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0bc.png",Canal 13 HD
+http://177.53.153.20:8001/play/a0bc/index.m3u8
+#EXTINF:-1,Canal 13 HD
+http://177.234.247.66:8888/play/a02z/index.m3u8
+#EXTINF:-1,Canal 24 Horas HD
+http://200.59.188.3:8000/play/a02w
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0bm.png",Canal 24 Horas HD
+http://177.93.41.134:4000/play/a0bm/index.m3u8
+#EXTINF:-1,Canal 24 Horas HD
+http://177.234.247.66:8888/play/a035/index.m3u8
+#EXTINF:-1,Canal Caracol
+http://200.59.188.3:8000/play/a039
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0d5.png",Canal Caracol
+http://177.93.41.134:4000/play/a0d5/index.m3u8
+#EXTINF:-1,Canal Claro
+http://200.59.188.3:8000/play/a07t
+#EXTINF:-1,Canal Claro HD
+http://204.157.251.250:8000/play/a06r/index.m3u8
+#EXTINF:-1,Canal del Congreso
+http://190.61.43.118:45000/play/a03a
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0da.png",Canal del Congreso
+http://177.93.41.134:4000/play/a0da/index.m3u8
+#EXTINF:-1,Canal Estrellas
+http://190.61.43.118:45000/play/a06h
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0bg.png",Canal Estrellas
+http://177.93.41.134:4000/play/a0bg/index.m3u8
+#EXTINF:-1,CANAL I
+http://200.59.188.3:8000/play/a09h
+#EXTINF:-1,Canal Institucional
+http://190.61.43.118:45000/play/a039
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0d9.png",Canal Institucional
+http://177.93.41.134:4000/play/a0d9/index.m3u8
+#EXTINF:-1,Canal Institucional HD
+http://200.116.199.180:8000/play/a05f
+#EXTINF:-1,Canal Institucional HD
+http://177.234.247.66:8888/play/a00l/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0bd.png",Canal N
+http://177.53.153.20:8001/play/a0bd/index.m3u8
+#EXTINF:-1,Canal RCN
+http://200.59.188.3:8000/play/a03a
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0d6.png",Canal RCN
+http://177.93.41.134:4000/play/a0d6/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a00z.png",CANAL TRECE
+http://177.93.41.134:4000/play/a00z/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a010.png",CANAL TRECE +
+http://177.93.41.134:4000/play/a010/index.m3u8
+#EXTINF:-1,Canal TRO
+http://177.234.247.66:8888/play/a07l/index.m3u8
+#EXTINF:-1,Canal Uno
+http://190.61.43.118:45000/play/a036
+#EXTINF:-1,Canal Uno
+http://200.59.188.3:8000/play/a037
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0d3.png",Canal Uno
+http://177.93.41.134:4000/play/a0d3/index.m3u8
+#EXTINF:-1,-Canal1
+http://177.234.247.66:8888/play/a08b/index.m3u8
+#EXTINF:-1,Capital
+http://190.61.43.118:45000/play/a03g
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0dl.png",Capital
+http://177.93.41.134:4000/play/a0dl/index.m3u8
+#EXTINF:-1,Caracol
+http://177.234.247.66:8888/play/a07j/index.m3u8
+#EXTINF:-1,Caracol HD
+http://190.61.43.118:45000/play/a02v
+#EXTINF:-1,Caracol HD
+http://200.116.199.180:8000/play/a05b
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a08p.png",Caracol HD
+http://177.93.41.134:4000/play/a08p/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a04a.png",Caracol HD
+http://177.53.153.20:8001/play/a04a/index.m3u8
+#EXTINF:-1,Cartoon Network HD
+http://190.61.43.118:45000/play/a01y
+#EXTINF:-1,Cartoon Network HD
+http://200.59.188.3:8000/play/a022
+#EXTINF:-1,Cartoon Network HD
+http://200.116.199.180:8000/play/a04d
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03d.png",Cartoon Network HD
+http://177.53.153.20:8001/play/a03d/index.m3u8
+#EXTINF:-1,CARTOON NT HD
+http://204.157.251.250:8000/play/a06s/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a05h.png",Cartoonito
+http://177.53.153.20:8001/play/a05h/index.m3u8
+#EXTINF:-1,CCI Channel
+http://200.59.188.3:8000/play/a09g
+#EXTINF:-1,CDO BÆsico
+http://177.234.247.66:8888/play/a06q/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a01l.png",CDO Premium
+http://177.53.153.20:8001/play/a01l/index.m3u8
+#EXTINF:-1,CERTV
+http://204.157.251.250:8000/play/a07w/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a027.png",CHV HD
+http://177.53.153.20:8001/play/a027/index.m3u8
+#EXTINF:-1,CHV HD
+http://177.234.247.66:8888/play/a00o/index.m3u8
+#EXTINF:-1,Cine Latino
+http://204.157.251.250:8000/play/a08n/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0a9.png",Cine Latino
+http://177.53.153.20:8001/play/a0a9/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0f9.png",Cinecanal
+http://177.93.41.134:4000/play/a0f9/index.m3u8
+#EXTINF:-1,CineCanal
+http://204.157.251.250:8000/play/a08q/index.m3u8
+#EXTINF:-1,Cinecanal HD
+http://200.59.188.3:8000/play/a01x
+#EXTINF:-1,Cinecanal HD
+http://200.116.199.180:8000/play/a04b
+#EXTINF:-1,Cinecanal HD
+http://177.234.247.66:8888/play/a025/index.m3u8
+#EXTINF:-1,CINECANAL HD
+http://204.157.251.250:8000/play/a07v/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a08n.png",CINECANAL HD
+http://177.53.153.20:8001/play/a08n/index.m3u8
+#EXTINF:-1,Cinemax
+http://190.61.43.118:45000/play/a05i
+#EXTINF:-1,Cinemax
+http://200.59.188.3:8000/play/a03s
+#EXTINF:-1,CineMax
+http://204.157.251.250:8000/play/a08o/index.m3u8
+#EXTINF:-1,Cinemax HD
+http://200.59.188.3:8000/play/a016
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a01d.png",Cinemax HD
+http://177.93.41.134:4000/play/a01d/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0bn.png",Cinemax HD
+http://177.53.153.20:8001/play/a0bn/index.m3u8
+#EXTINF:-1,Cinemax HD
+http://177.234.247.66:8888/play/a00y/index.m3u8
+#EXTINF:-1,City TV
+http://190.61.43.118:45000/play/a03f
+#EXTINF:-1,City TV
+http://200.59.188.3:8000/play/a03o
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0dk.png",City TV
+http://177.93.41.134:4000/play/a0dk/index.m3u8
+#EXTINF:-1,City TV
+http://177.234.247.66:8888/play/a05o/index.m3u8
+#EXTINF:-1,Claro Cinema
+http://204.157.251.250:8000/play/a07r/index.m3u8
+#EXTINF:-1,Claro Cinema
+http://200.59.188.3:8000/play/a043
+#EXTINF:-1,Claro Sports
+http://200.59.188.3:8000/play/a05j
+#EXTINF:-1,Claro Sports 1 HD
+http://204.157.251.250:8000/play/a06p/index.m3u8
+#EXTINF:-1,Claro Sports 1 SD
+http://204.157.251.250:8000/play/a08f/index.m3u8
+#EXTINF:-1,Claro Sports 2 HD
+http://204.157.251.250:8000/play/a06q/index.m3u8
+#EXTINF:-1,CLAVE
+http://200.59.188.3:8000/play/a08i
+#EXTINF:-1,Clover HD
+http://200.59.188.3:8000/play/a00o
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a020.png",Clover HD
+http://177.53.153.20:8001/play/a020/index.m3u8
+#EXTINF:-1,Clover HD
+http://177.234.247.66:8888/play/a00f/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a01q.png",CNN Chile HD
+http://177.53.153.20:8001/play/a01q/index.m3u8
+#EXTINF:-1,CNN Chile HD
+http://177.234.247.66:8888/play/a004/index.m3u8
+#EXTINF:-1,CNN Espaæol
+http://177.234.247.66:8888/play/a05v/index.m3u8
+#EXTINF:-1,CNN Espanol
+http://190.61.43.118:45000/play/a044
+#EXTINF:-1,CNN Espanol
+http://200.59.188.3:8000/play/a06d
+#EXTINF:-1,CNN Internacional
+http://204.157.251.250:8000/play/a068/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a04v.png",CNN Internacional
+http://177.53.153.20:8001/play/a04v/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a05z.png",CNNE
+http://177.53.153.20:8001/play/a05z/index.m3u8
+#EXTINF:-1,COLOMBEIA
+http://200.59.188.3:8000/play/a08q
+#EXTINF:-1,ColoradosTV
+http://177.234.247.66:8888/play/a07u/index.m3u8
+#EXTINF:-1,Comedy Central HD
+http://200.59.188.3:8000/play/a017
+#EXTINF:-1,Comedy Central HD
+http://200.116.199.180:8000/play/a03y
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0bk.png",Comedy Central HD
+http://177.93.41.134:4000/play/a0bk/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02i.png",Comedy Central HD
+http://177.53.153.20:8001/play/a02i/index.m3u8
+#EXTINF:-1,Comedy Central HD
+http://177.234.247.66:8888/play/a00z/index.m3u8
+#EXTINF:-1,COMEDY CENTRAL SER
+http://200.116.199.180:8000/play/a061
+#EXTINF:-1,Concert Channel
+http://204.157.251.250:8000/play/a08j/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0e0.png",Concert Channel
+http://177.53.153.20:8001/play/a0e0/index.m3u8
+#EXTINF:-1,ConCiencia TV
+http://200.59.188.3:8000/play/a08t
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a00k.png",CREOTV HD
+http://177.53.153.20:8001/play/a00k/index.m3u8
+#EXTINF:-1,Cristovisiðn
+http://177.234.247.66:8888/play/a07q/index.m3u8
+#EXTINF:-1,De Pelicula
+http://200.116.199.180:8000/play/a050
+#EXTINF:-1,De PelŦcula
+http://177.234.247.66:8888/play/a07g/index.m3u8
+#EXTINF:-1,DHE
+http://204.157.251.250:8000/play/a06n/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0bq.png",DHE HD
+http://177.93.41.134:4000/play/a0bq/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a04c.png",DHE HD
+http://177.53.153.20:8001/play/a04c/index.m3u8
+#EXTINF:-1,DHE HD
+http://177.234.247.66:8888/play/a038/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a00h.png",DIRECTV Liga 1 Max
+http://177.53.153.20:8001/play/a00h/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0em.png",DIRECTV SPORTS
+http://177.53.153.20:8001/play/a0em/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a097.png",DISC THEATHER HD
+http://177.53.153.20:8001/play/a097/index.m3u8
+#EXTINF:-1,Discovery Channel
+http://204.157.251.250:8000/play/a07k/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0b4.png",Discovery Channel
+http://177.93.41.134:4000/play/a0b4/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0ar.png",Discovery Channel HD
+http://177.53.153.20:8001/play/a0ar/index.m3u8
+#EXTINF:-1,Discovery H&H HD
+http://200.59.188.3:8000/play/a01e
+#EXTINF:-1,Discovery H&H HD
+http://200.116.199.180:8000/play/a041
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a064.png",Discovery H&H HD
+http://177.93.41.134:4000/play/a064/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02p.png",Discovery H&H HD
+http://177.53.153.20:8001/play/a02p/index.m3u8
+#EXTINF:-1,Discovery H&H HD
+http://177.234.247.66:8888/play/a017/index.m3u8
+#EXTINF:-1,Discovery HD
+http://190.61.43.118:45000/play/a02y
+#EXTINF:-1,Discovery HD
+http://200.59.188.3:8000/play/a031
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a08s.png",Discovery HD
+http://177.93.41.134:4000/play/a08s/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a04d.png",Discovery HD
+http://177.53.153.20:8001/play/a04d/index.m3u8
+#EXTINF:-1,Discovery Home & Health
+http://204.157.251.250:8000/play/a08d/index.m3u8
+#EXTINF:-1,Discovery ID
+http://190.61.43.118:45000/play/a06e
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0av.png",Discovery ID HD
+http://177.53.153.20:8001/play/a0av/index.m3u8
+#EXTINF:-1,Discovery Kids
+http://204.157.251.250:8000/play/a088/index.m3u8
+#EXTINF:-1,Discovery Kids HD
+http://204.157.251.250:8000/play/a06e/index.m3u8
+#EXTINF:-1,Discovery Kids HD
+http://190.61.43.118:45000/play/a019
+#EXTINF:-1,Discovery Kids HD
+http://200.59.188.3:8000/play/a01d
+#EXTINF:-1,Discovery Kids HD
+http://200.116.199.180:8000/play/a040
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a01m.png",Discovery Kids HD
+http://177.93.41.134:4000/play/a01m/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02o.png",Discovery Kids HD
+http://177.53.153.20:8001/play/a02o/index.m3u8
+#EXTINF:-1,Discovery Kids HD
+http://177.234.247.66:8888/play/a016/index.m3u8
+#EXTINF:-1,Discovery Science
+http://204.157.251.250:8000/play/a063/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a04q.png",Discovery Science
+http://177.53.153.20:8001/play/a04q/index.m3u8
+#EXTINF:-1,Discovery Theater HD
+http://200.59.188.3:8000/play/a01f
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a08b.png",Discovery Theater HD
+http://177.93.41.134:4000/play/a08b/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02q.png",Discovery Theater HD
+http://177.53.153.20:8001/play/a02q/index.m3u8
+#EXTINF:-1,Discovery Theater HD
+http://177.234.247.66:8888/play/a018/index.m3u8
+#EXTINF:-1,Discovery Turbo
+http://204.157.251.250:8000/play/a08c/index.m3u8
+#EXTINF:-1,Discovery Turbo
+http://190.61.43.118:45000/play/a040
+#EXTINF:-1,Discovery Turbo
+http://200.59.188.3:8000/play/a045
+#EXTINF:-1,Discovery Turbo
+http://200.116.199.180:8000/play/a04w
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a09y.png",Discovery Turbo
+http://177.53.153.20:8001/play/a09y/index.m3u8
+#EXTINF:-1,Discovery Turbo
+http://177.234.247.66:8888/play/a079/index.m3u8
+#EXTINF:-1,Discovery World HD
+http://200.59.188.3:8000/play/a01w
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a037.png",Discovery World HD
+http://177.53.153.20:8001/play/a037/index.m3u8
+#EXTINF:-1,Disney
+http://204.157.251.250:8000/play/a08a/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0bi.png",Disney
+http://177.53.153.20:8001/play/a0bi/index.m3u8
+#EXTINF:-1,Disney Channel
+http://190.61.43.118:45000/play/a06b
+#EXTINF:-1,Disney Channel
+http://200.59.188.3:8000/play/a06x
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0b3.png",Disney Channel
+http://177.93.41.134:4000/play/a0b3/index.m3u8
+#EXTINF:-1,Disney HD
+http://200.59.188.3:8000/play/a00y
+#EXTINF:-1,Disney HD
+http://200.116.199.180:8000/play/a03s
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a03o.png",Disney HD
+http://177.93.41.134:4000/play/a03o/index.m3u8
+#EXTINF:-1,Disney HD
+http://177.234.247.66:8888/play/a00q/index.m3u8
+#EXTINF:-1,Disney Jr
+http://190.61.43.118:45000/play/a045
+#EXTINF:-1,Disney Jr
+http://200.59.188.3:8000/play/a06p
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a05i.png",Disney JR
+http://177.53.153.20:8001/play/a05i/index.m3u8
+#EXTINF:-1,Disney Junior
+http://200.116.199.180:8000/play/a04t
+#EXTINF:-1,Disney Junior
+http://177.234.247.66:8888/play/a06l/index.m3u8
+#EXTINF:-1,Distrito Comedia
+http://177.234.247.66:8888/play/a01n/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0b7.png",E Entertainment
+http://177.93.41.134:4000/play/a0b7/index.m3u8
+#EXTINF:-1,E!
+http://204.157.251.250:8000/play/a07h/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a06b.png",E! Entertairment HD
+http://177.53.153.20:8001/play/a06b/index.m3u8
+#EXTINF:-1,E! HD
+http://200.116.199.180:8000/play/a04l
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0ez.png",E! HD
+http://177.93.41.134:4000/play/a0ez/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03s.png",E! HD
+http://177.53.153.20:8001/play/a03s/index.m3u8
+#EXTINF:-1,-ECDF HD
+http://177.234.247.66:8888/play/a07z/index.m3u8
+#EXTINF:-1,Ecuador TV
+http://177.234.247.66:8888/play/a01w/index.m3u8
+#EXTINF:-1,Ecuavisa
+http://177.234.247.66:8888/play/a01v/index.m3u8
+#EXTINF:-1,El Gourmet HD
+http://200.59.188.3:8000/play/a01a
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a06s.png",El Gourmet HD
+http://177.93.41.134:4000/play/a06s/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02l.png",El Gourmet HD
+http://177.53.153.20:8001/play/a02l/index.m3u8
+#EXTINF:-1,El Trece
+http://177.234.247.66:8888/play/a06y/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0f2.png",ElCanaldelFutbol HD
+http://177.93.41.134:4000/play/a0f2/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a040.png",ElCanaldelFutbol HD
+http://177.53.153.20:8001/play/a040/index.m3u8
+#EXTINF:-1,Enlace
+http://177.234.247.66:8888/play/a07p/index.m3u8
+#EXTINF:-1,Epoca
+http://177.234.247.66:8888/play/a05p/index.m3u8
+#EXTINF:-1,ESPN
+http://204.157.251.250:8000/play/a07o/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0ba.png",ESPN
+http://177.93.41.134:4000/play/a0ba/index.m3u8
+#EXTINF:-1,ESPN 2
+http://204.157.251.250:8000/play/a07p/index.m3u8
+#EXTINF:-1,ESPN 2 HD
+http://190.61.43.118:45000/play/a053
+#EXTINF:-1,ESPN 2 HD
+http://200.116.199.180:8000/play/a03p
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a06j.png",ESPN 2 HD
+http://177.93.41.134:4000/play/a06j/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a021.png",ESPN 2 HD
+http://177.53.153.20:8001/play/a021/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0dw.png",ESPN 2 HD
+http://177.53.153.20:8001/play/a0dw/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0b9.png",ESPN 2 Latin
+http://177.93.41.134:4000/play/a0b9/index.m3u8
+#EXTINF:-1,ESPN 3 HD
+http://190.61.43.118:45000/play/a051
+#EXTINF:-1,ESPN 3 HD
+http://200.116.199.180:8000/play/a03u
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a03l.png",ESPN 3 HD
+http://177.93.41.134:4000/play/a03l/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02c.png",ESPN 3 HD
+http://177.53.153.20:8001/play/a02c/index.m3u8
+#EXTINF:-1,ESPN 4
+http://190.61.43.118:45000/play/a06w
+#EXTINF:-1,ESPN 4 HD
+http://200.116.199.180:8000/play/a045
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a08c.png",ESPN 4 HD
+http://177.93.41.134:4000/play/a08c/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0dx.png",ESPN 4HD
+http://177.53.153.20:8001/play/a0dx/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0e5.png",ESPN 5HD
+http://177.93.41.134:4000/play/a0e5/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0dr.png",ESPN 5HD
+http://177.53.153.20:8001/play/a0dr/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a065.png",ESPN 6
+http://177.53.153.20:8001/play/a065/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0dv.png",ESPN 6HD
+http://177.53.153.20:8001/play/a0dv/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0e6.png",ESPN 7HD
+http://177.93.41.134:4000/play/a0e6/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0ds.png",ESPN 7HD
+http://177.53.153.20:8001/play/a0ds/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0de.png",ESPN CO
+http://177.93.41.134:4000/play/a0de/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0e8.png",ESPN Extra
+http://177.93.41.134:4000/play/a0e8/index.m3u8
+#EXTINF:-1,ESPN EXTRA HD
+http://190.61.43.118:45000/play/a01v
+#EXTINF:-1,ESPN EXTRA HD
+http://200.59.188.3:8000/play/a01z
+#EXTINF:-1,ESPN EXTRA HD
+http://200.116.199.180:8000/play/a04c
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03a.png",ESPN EXTRA HD
+http://177.53.153.20:8001/play/a03a/index.m3u8
+#EXTINF:-1,ESPN HD
+http://190.61.43.118:45000/play/a01l
+#EXTINF:-1,ESPN HD
+http://200.116.199.180:8000/play/a04k
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a090.png",ESPN HD
+http://177.93.41.134:4000/play/a090/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a025.png",ESPN HD
+http://177.53.153.20:8001/play/a025/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0dt.png",ESPN Premium HD
+http://177.53.153.20:8001/play/a0dt/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0f5.png",ET Canal El Tiempo
+http://177.93.41.134:4000/play/a0f5/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0ek.png",EURO Channel
+http://177.53.153.20:8001/play/a0ek/index.m3u8
+#EXTINF:-1,Eurochannel
+http://177.234.247.66:8888/play/a05x/index.m3u8
+#EXTINF:-1,Europa Europa
+http://177.234.247.66:8888/play/a07r/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a08y.png",Europa HD
+http://177.53.153.20:8001/play/a08y/index.m3u8
+#EXTINF:-1,EWTN
+http://177.234.247.66:8888/play/a06o/index.m3u8
+#EXTINF:-1,Exa TV
+http://204.157.251.250:8000/play/a07q/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a08i.png",Exa TV
+http://177.53.153.20:8001/play/a08i/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0b3.png",EXITOSA TV
+http://177.53.153.20:8001/play/a0b3/index.m3u8
+#EXTINF:-1,Film & Arts
+http://204.157.251.250:8000/play/a06m/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a08t.png",Film & arts HD
+http://177.53.153.20:8001/play/a08t/index.m3u8
+#EXTINF:-1,Food Network HD
+http://200.59.188.3:8000/play/a02k
+#EXTINF:-1,Food Network HD
+http://200.116.199.180:8000/play/a04m
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03v.png",Food Network HD
+http://177.53.153.20:8001/play/a03v/index.m3u8
+#EXTINF:-1,Fox Sports 1 HD
+http://200.59.188.3:8000/play/a032
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a08t.png",Fox Sports 1 HD
+http://177.93.41.134:4000/play/a08t/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0bh.png",Fox Sports 2
+http://177.93.41.134:4000/play/a0bh/index.m3u8
+#EXTINF:-1,FOX Sports 2 HD
+http://190.61.43.118:45000/play/a01g
+#EXTINF:-1,FOX Sports 2 HD
+http://200.59.188.3:8000/play/a01k
+#EXTINF:-1,FOX Sports 2 HD
+http://200.116.199.180:8000/play/a046
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a01y.png",FOX Sports 2 HD
+http://177.93.41.134:4000/play/a01y/index.m3u8
+#EXTINF:-1,FOX Sports 2 HD
+http://177.234.247.66:8888/play/a01d/index.m3u8
+#EXTINF:-1,Fox Sports 3
+http://190.61.43.118:45000/play/a060
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0bi.png",Fox Sports 3
+http://177.93.41.134:4000/play/a0bi/index.m3u8
+#EXTINF:-1,Fox Sports 3 HD
+http://200.116.199.180:8000/play/a03v
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a01b.png",Fox Sports 3 HD
+http://177.93.41.134:4000/play/a01b/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02d.png",Fox Sports 3 HD
+http://177.53.153.20:8001/play/a02d/index.m3u8
+#EXTINF:-1,France 24
+http://177.234.247.66:8888/play/a06x/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a09j.png",FUTV CR
+http://177.53.153.20:8001/play/a09j/index.m3u8
+#EXTINF:-1,FX HD
+http://190.61.43.118:45000/play/a01k
+#EXTINF:-1,FX HD
+http://200.59.188.3:8000/play/a01o
+#EXTINF:-1,FX HD
+http://200.116.199.180:8000/play/a049
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a065.png",FX HD
+http://177.93.41.134:4000/play/a065/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02z.png",FX HD
+http://177.53.153.20:8001/play/a02z/index.m3u8
+#EXTINF:-1,Gamavisiðn
+http://177.234.247.66:8888/play/a01u/index.m3u8
+#EXTINF:-1,GLOBAL
+http://177.234.247.66:8888/play/a06f/index.m3u8
+#EXTINF:-1,Globovision
+http://177.234.247.66:8888/play/a073/index.m3u8
+#EXTINF:-1,GLOBOVISION
+http://200.59.188.3:8000/play/a093
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0f8.png",Golden Edge
+http://177.93.41.134:4000/play/a0f8/index.m3u8
+#EXTINF:-1,Golden Edge
+http://177.234.247.66:8888/play/a071/index.m3u8
+#EXTINF:-1,Golden HD
+http://200.116.199.180:8000/play/a07g
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0ew.png",Golden HD
+http://177.93.41.134:4000/play/a0ew/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0bx.png",Golden HD
+http://177.53.153.20:8001/play/a0bx/index.m3u8
+#EXTINF:-1,Golden HD
+http://177.234.247.66:8888/play/a02l/index.m3u8
+#EXTINF:-1,Golden Premiere 2 HD
+http://204.157.251.250:8000/play/a06h/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a054.png",Golden Premiere 2 HD
+http://177.53.153.20:8001/play/a054/index.m3u8
+#EXTINF:-1,Golden Premiere HD
+http://204.157.251.250:8000/play/a06g/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a053.png",Golden Premiere HD
+http://177.53.153.20:8001/play/a053/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0br.png",GOLDEN TRANSCODIN
+http://177.53.153.20:8001/play/a0br/index.m3u8
+#EXTINF:-1,Golf Channel
+http://204.157.251.250:8000/play/a067/index.m3u8
+#EXTINF:-1,Golf Channel
+http://177.234.247.66:8888/play/a06p/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a06m.png",Golf Channel HD
+http://177.53.153.20:8001/play/a06m/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03z.png",GOLPERU HD
+http://177.53.153.20:8001/play/a03z/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03t.png",GolTV HD
+http://177.53.153.20:8001/play/a03t/index.m3u8
+#EXTINF:-1,GolTV HD
+http://177.234.247.66:8888/play/a02q/index.m3u8
+#EXTINF:-1,-Goltv Nacional
+http://177.234.247.66:8888/play/a089/index.m3u8
+#EXTINF:-1,HBO
+http://200.59.188.3:8000/play/a03r
+#EXTINF:-1,HBO 2 HD
+http://190.61.43.118:45000/play/a023
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0dn.png",HBO 2 HD
+http://177.53.153.20:8001/play/a0dn/index.m3u8
+#EXTINF:-1,HBO 2 HD
+http://177.234.247.66:8888/play/a02f/index.m3u8
+#EXTINF:-1,HBO Family
+http://190.61.43.118:45000/play/a05y
+#EXTINF:-1,HBO Family HD
+http://204.157.251.250:8000/play/a06w/index.m3u8
+#EXTINF:-1,HBO Family HD
+http://200.59.188.3:8000/play/a034
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a08u.png",HBO Family HD
+http://177.93.41.134:4000/play/a08u/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a04g.png",HBO Family HD
+http://177.53.153.20:8001/play/a04g/index.m3u8
+#EXTINF:-1,HBO Family HD
+http://177.234.247.66:8888/play/a03c/index.m3u8
+#EXTINF:-1,HBO HD
+http://204.157.251.250:8000/play/a06t/index.m3u8
+#EXTINF:-1,HBO HD
+http://190.61.43.118:45000/play/a01w
+#EXTINF:-1,HBO HD
+http://200.59.188.3:8000/play/a020
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03b.png",HBO HD
+http://177.53.153.20:8001/play/a03b/index.m3u8
+#EXTINF:-1,HBO HD
+http://177.234.247.66:8888/play/a028/index.m3u8
+#EXTINF:-1,HBO Plus
+http://200.59.188.3:8000/play/a06m
+#EXTINF:-1,HBO Plus
+http://177.234.247.66:8888/play/a066/index.m3u8
+#EXTINF:-1,HBO Plus HD
+http://204.157.251.250:8000/play/a06v/index.m3u8
+#EXTINF:-1,HBO POP HD
+http://200.59.188.3:8000/play/a00m
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a06d.png",HBO POP HD
+http://177.93.41.134:4000/play/a06d/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a01y.png",HBO POP HD
+http://177.53.153.20:8001/play/a01y/index.m3u8
+#EXTINF:-1,HBO POP HD
+http://177.234.247.66:8888/play/a00d/index.m3u8
+#EXTINF:-1,HBO Signature
+http://177.234.247.66:8888/play/a067/index.m3u8
+#EXTINF:-1,HBO XTREME
+http://204.157.251.250:8000/play/a06x/index.m3u8
+#EXTINF:-1,HBO XTREME HD
+http://200.59.188.3:8000/play/a035
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a08v.png",HBO XTREME HD
+http://177.93.41.134:4000/play/a08v/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0dc.png",HBO XTREME HD
+http://177.53.153.20:8001/play/a0dc/index.m3u8
+#EXTINF:-1,HBO XTREME HD
+http://177.234.247.66:8888/play/a03d/index.m3u8
+#EXTINF:-1,HBO XTREME SD
+http://190.61.43.118:45000/play/a05u
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0dq.png",HBO2
+http://177.53.153.20:8001/play/a0dq/index.m3u8
+#EXTINF:-1,HBO2 HD
+http://204.157.251.250:8000/play/a06u/index.m3u8
+#EXTINF:-1,HCH
+http://200.59.188.3:8000/play/a08j
+#EXTINF:-1,HGTV
+http://200.116.199.180:8000/play/a04v
+#EXTINF:-1,HGTV
+http://177.234.247.66:8888/play/a078/index.m3u8
+#EXTINF:-1,History 2 HD
+http://200.59.188.3:8000/play/a033
+#EXTINF:-1,History 2 HD
+http://200.116.199.180:8000/play/a05g
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a04f.png",History 2 HD
+http://177.53.153.20:8001/play/a04f/index.m3u8
+#EXTINF:-1,History 2 HD
+http://177.234.247.66:8888/play/a03b/index.m3u8
+#EXTINF:-1,History Channel
+http://204.157.251.250:8000/play/a07m/index.m3u8
+#EXTINF:-1,History Channel
+http://190.61.43.118:45000/play/a061
+#EXTINF:-1,History Channel HD
+http://200.59.188.3:8000/play/a00e
+#EXTINF:-1,History Channel HD
+http://200.116.199.180:8000/play/a03j
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a031.png",History Channel HD
+http://177.93.41.134:4000/play/a031/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a01r.png",History Channel HD
+http://177.53.153.20:8001/play/a01r/index.m3u8
+#EXTINF:-1,History Channel HD
+http://177.234.247.66:8888/play/a005/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a064.png",History HD
+http://177.53.153.20:8001/play/a064/index.m3u8
+#EXTINF:-1,Hogar TV
+http://177.234.247.66:8888/play/a08i/index.m3u8
+#EXTINF:-1,HOLA TV HD
+http://200.59.188.3:8000/play/a00z
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02a.png",HOLA TV HD
+http://177.53.153.20:8001/play/a02a/index.m3u8
+#EXTINF:-1,HOLA TV HD
+http://177.234.247.66:8888/play/a00r/index.m3u8
+#EXTINF:-1,Hola!TV
+http://204.157.251.250:8000/play/a064/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a098.png",Home & Health HD
+http://177.53.153.20:8001/play/a098/index.m3u8
+#EXTINF:-1,Home Garden Latino
+http://204.157.251.250:8000/play/a062/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a04p.png",Home Garden Latino
+http://177.53.153.20:8001/play/a04p/index.m3u8
+#EXTINF:-1,HomeandHealth
+http://190.61.43.118:45000/play/a06f
+#EXTINF:-1,HTV
+http://200.116.199.180:8000/play/a04x
+#EXTINF:-1,HTV
+http://177.234.247.66:8888/play/a07a/index.m3u8
+#EXTINF:-1,HTV SER
+http://200.116.199.180:8000/play/a077
+#EXTINF:-1,HTV SER
+http://200.116.199.180:8000/play/a05z
+#EXTINF:-1,ID
+http://204.157.251.250:8000/play/a08e/index.m3u8
+#EXTINF:-1,ID HD
+http://200.59.188.3:8000/play/a018
+#EXTINF:-1,ID HD
+http://200.116.199.180:8000/play/a03z
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a06q.png",ID HD
+http://177.93.41.134:4000/play/a06q/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02j.png",ID HD
+http://177.53.153.20:8001/play/a02j/index.m3u8
+#EXTINF:-1,ID HD
+http://177.234.247.66:8888/play/a010/index.m3u8
+#EXTINF:-1,Infast
+http://200.59.188.3:8000/play/a0au
+#EXTINF:-1,Kanal D Drama HD
+http://200.59.188.3:8000/play/a021
+#EXTINF:-1,Kanal D Drama HD
+http://200.116.199.180:8000/play/a05e
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03c.png",Kanal D Drama HD
+http://177.53.153.20:8001/play/a03c/index.m3u8
+#EXTINF:-1,Kanal D Drama HD
+http://177.234.247.66:8888/play/a029/index.m3u8
+#EXTINF:-1,-Kids
+http://177.234.247.66:8888/play/a085/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a024.png",La Red HD
+http://177.53.153.20:8001/play/a024/index.m3u8
+#EXTINF:-1,La Red HD
+http://177.234.247.66:8888/play/a00j/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0db.png",la tele Colombia HD
+http://177.53.153.20:8001/play/a0db/index.m3u8
+#EXTINF:-1,La voz de Maria
+http://204.157.251.250:8000/play/a08g/index.m3u8
+#EXTINF:-1,Las Estrellas HD
+http://200.59.188.3:8000/play/a02z
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a08r.png",Las Estrellas HD
+http://177.93.41.134:4000/play/a08r/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0by.png",Las Estrellas HD
+http://177.53.153.20:8001/play/a0by/index.m3u8
+#EXTINF:-1,Las Estrellas HD
+http://177.234.247.66:8888/play/a037/index.m3u8
+#EXTINF:-1,Las Estrellas MX
+http://200.59.188.3:8000/play/a0at
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a07i.png",Latin America Sport
+http://177.53.153.20:8001/play/a07i/index.m3u8
+#EXTINF:-1,Latina HD
+http://200.59.188.3:8000/play/a02m
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0f0.png",Latina HD
+http://177.93.41.134:4000/play/a0f0/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03x.png",Latina HD
+http://177.53.153.20:8001/play/a03x/index.m3u8
+#EXTINF:-1,Latina HD
+http://177.234.247.66:8888/play/a02u/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0e4.png",LATINA HD
+http://177.53.153.20:8001/play/a0e4/index.m3u8
+#EXTINF:-1,Lifetime
+http://200.59.188.3:8000/play/a05p
+#EXTINF:-1,Lifetime
+http://200.116.199.180:8000/play/a04z
+#EXTINF:-1,Lifetime
+http://177.234.247.66:8888/play/a07f/index.m3u8
+#EXTINF:-1,Lolly Kids HD
+http://200.59.188.3:8000/play/a02s
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0bo.png",Lolly Kids HD
+http://177.93.41.134:4000/play/a0bo/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a042.png",Lolly Kids HD
+http://177.53.153.20:8001/play/a042/index.m3u8
+#EXTINF:-1,Lolly Kids HD
+http://177.234.247.66:8888/play/a031/index.m3u8
+#EXTINF:-1,Love Nature HD
+http://200.59.188.3:8000/play/a02t
+#EXTINF:-1,Love Nature HD
+http://200.116.199.180:8000/play/a04o
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0bp.png",Love Nature HD
+http://177.93.41.134:4000/play/a0bp/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0bo.png",Love Nature HD
+http://177.53.153.20:8001/play/a0bo/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0bs.png",Love Nature HD TRANSCODING
+http://177.53.153.20:8001/play/a0bs/index.m3u8
+#EXTINF:-1,-MAjestadTV
+http://177.234.247.66:8888/play/a084/index.m3u8
+#EXTINF:-1,-Makrodigital
+http://177.234.247.66:8888/play/a08d/index.m3u8
+#EXTINF:-1,Mas Chic
+http://204.157.251.250:8000/play/a05z/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a04m.png",Mas Chic
+http://177.53.153.20:8001/play/a04m/index.m3u8
+#EXTINF:-1,MEGA HD
+http://200.59.188.3:8000/play/a089
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a035.png",MEGA HD
+http://177.53.153.20:8001/play/a035/index.m3u8
+#EXTINF:-1,MEGA HD
+http://177.234.247.66:8888/play/a022/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0cv.png",MEGAVISION
+http://177.53.153.20:8001/play/a0cv/index.m3u8
+#EXTINF:-1,Meridiano
+http://200.59.188.3:8000/play/a096
+#EXTINF:-1,-MiMusica Reggaeton
+http://177.234.247.66:8888/play/a080/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0cx.png",MONITOR TV
+http://177.53.153.20:8001/play/a0cx/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0ca.png",Movistar Deportes HD
+http://177.53.153.20:8001/play/a0ca/index.m3u8
+#EXTINF:-1,Movistar Deportes HD
+http://177.234.247.66:8888/play/a02j/index.m3u8
+#EXTINF:-1,Movistar Plus
+http://177.234.247.66:8888/play/a06c/index.m3u8
+#EXTINF:-1,MTV
+http://204.157.251.250:8000/play/a08i/index.m3u8
+#EXTINF:-1,MTV 00s
+http://200.59.188.3:8000/play/a014
+#EXTINF:-1,MTV 00s
+http://200.116.199.180:8000/play/a03x
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a09c.png",MTV 00s HD
+http://177.53.153.20:8001/play/a09c/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a05v.png",MTV 80s
+http://177.53.153.20:8001/play/a05v/index.m3u8
+#EXTINF:-1,MTV HD
+http://200.59.188.3:8000/play/a02x
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0bn.png",MTV HD
+http://177.93.41.134:4000/play/a0bn/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a049.png",MTV HD
+http://177.53.153.20:8001/play/a049/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a05u.png",MTV Hits
+http://177.53.153.20:8001/play/a05u/index.m3u8
+#EXTINF:-1,MTV LIVE HD
+http://200.59.188.3:8000/play/a01i
+#EXTINF:-1,MTV LIVE HD
+http://200.116.199.180:8000/play/a044
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0e4.png",MTV LIVE HD
+http://177.93.41.134:4000/play/a0e4/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02t.png",MTV LIVE HD
+http://177.53.153.20:8001/play/a02t/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a09b.png",MTV SIM HD
+http://177.53.153.20:8001/play/a09b/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a07o.png",Multicinema
+http://177.53.153.20:8001/play/a07o/index.m3u8
+#EXTINF:-1,Multimedios
+http://204.157.251.250:8000/play/a06j/index.m3u8
+#EXTINF:-1,Multipremier
+http://204.157.251.250:8000/play/a08m/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0a8.png",Multipremier
+http://177.53.153.20:8001/play/a0a8/index.m3u8
+#EXTINF:-1,Multipremier
+http://177.234.247.66:8888/play/a08g/index.m3u8
+#EXTINF:-1,MUSIC TV
+http://200.59.188.3:8000/play/a08h
+#EXTINF:-1,My Time Movie
+http://200.59.188.3:8000/play/a0c0
+#EXTINF:-1,Nat Geo
+http://190.61.43.118:45000/play/a06i
+#EXTINF:-1,Nat Geo HD
+http://200.59.188.3:8000/play/a01v
+#EXTINF:-1,Nat Geo HD
+http://200.116.199.180:8000/play/a04a
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a036.png",Nat Geo HD
+http://177.53.153.20:8001/play/a036/index.m3u8
+#EXTINF:-1,Nat Geo HD
+http://177.234.247.66:8888/play/a023/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a05r.png",National Geographic
+http://177.53.153.20:8001/play/a05r/index.m3u8
+#EXTINF:-1,Nick HD
+http://200.59.188.3:8000/play/a00r
+#EXTINF:-1,Nick HD
+http://200.116.199.180:8000/play/a03r
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a046.png",Nick HD
+http://177.93.41.134:4000/play/a046/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a023.png",Nick HD
+http://177.53.153.20:8001/play/a023/index.m3u8
+#EXTINF:-1,Nick HD
+http://177.234.247.66:8888/play/a00i/index.m3u8
+#EXTINF:-1,Nick Jr
+http://200.59.188.3:8000/play/a044
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0bh.png",Nick Jr
+http://177.53.153.20:8001/play/a0bh/index.m3u8
+#EXTINF:-1,Nick Jr
+http://177.234.247.66:8888/play/a06h/index.m3u8
+#EXTINF:-1,Nick Music
+http://177.234.247.66:8888/play/a07o/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a095.png",Nick SIM HD
+http://177.53.153.20:8001/play/a095/index.m3u8
+#EXTINF:-1,Nickelodeon
+http://204.157.251.250:8000/play/a089/index.m3u8
+#EXTINF:-1,Nickelodeon
+http://190.61.43.118:45000/play/a03u
+#EXTINF:-1,Nickelodeon
+http://200.59.188.3:8000/play/a056
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a09v.png",Nickelodeon
+http://177.53.153.20:8001/play/a09v/index.m3u8
+#EXTINF:-1,NTN 24 Horas
+http://177.234.247.66:8888/play/a07b/index.m3u8
+#EXTINF:-1,NTV
+http://200.59.188.3:8000/play/a01s
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a033.png",NTV
+http://177.53.153.20:8001/play/a033/index.m3u8
+#EXTINF:-1,Nuestra Tele
+http://177.234.247.66:8888/play/a077/index.m3u8
+#EXTINF:-1,OROMAR TV
+http://177.234.247.66:8888/play/a01t/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a00v.png",Panamericana
+http://177.53.153.20:8001/play/a00v/index.m3u8
+#EXTINF:-1,Panamericana
+http://177.234.247.66:8888/play/a06b/index.m3u8
+#EXTINF:-1,Paramount
+http://204.157.251.250:8000/play/a06o/index.m3u8
+#EXTINF:-1,Paramount HD
+http://200.59.188.3:8000/play/a023
+#EXTINF:-1,Paramount HD
+http://200.116.199.180:8000/play/a04e
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03e.png",Paramount HD
+http://177.53.153.20:8001/play/a03e/index.m3u8
+#EXTINF:-1,Pasiones HD
+http://190.61.43.118:45000/play/a04x
+#EXTINF:-1,Pasiones HD
+http://200.59.188.3:8000/play/a00x
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a06o.png",Pasiones HD
+http://177.93.41.134:4000/play/a06o/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0at.png",Pasiones HD
+http://177.53.153.20:8001/play/a0at/index.m3u8
+#EXTINF:-1,Pasiones HD
+http://177.234.247.66:8888/play/a00p/index.m3u8
+#EXTINF:-1,Playboy
+http://204.157.251.250:8000/play/a06y/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0bg.png",Playboy HD
+http://177.53.153.20:8001/play/a0bg/index.m3u8
+#EXTINF:-1,Playboy HD
+http://177.234.247.66:8888/play/a01f/index.m3u8
+#EXTINF:-1,PLIM PLIM
+http://200.59.188.3:8000/play/a091
+#EXTINF:-1,-PlimPlim
+http://177.234.247.66:8888/play/a086/index.m3u8
+#EXTINF:-1,RAI
+http://177.234.247.66:8888/play/a05y/index.m3u8
+#EXTINF:-1,RCN
+http://177.234.247.66:8888/play/a076/index.m3u8
+#EXTINF:-1,RCN HD
+http://190.61.43.118:45000/play/a01m
+#EXTINF:-1,RCN HD
+http://200.116.199.180:8000/play/a059
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a03m.png",RCN HD
+http://177.93.41.134:4000/play/a03m/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0c4.png",RCN HD
+http://177.53.153.20:8001/play/a0c4/index.m3u8
+#EXTINF:-1,RCN HD
+http://177.234.247.66:8888/play/a07x/index.m3u8
+#EXTINF:-1,RCN Novelas
+http://190.61.43.118:45000/play/a06d
+#EXTINF:-1,RCN Novelas
+http://200.59.188.3:8000/play/a07q
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a07a.png",RCN Novelas
+http://177.53.153.20:8001/play/a07a/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a010.png",RED GLOBAL
+http://177.53.153.20:8001/play/a010/index.m3u8
+#EXTINF:-1,RHEMA TV
+http://204.157.251.250:8000/play/a08t/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a01d.png",RPP
+http://177.53.153.20:8001/play/a01d/index.m3u8
+#EXTINF:-1,RTS
+http://177.234.247.66:8888/play/a01o/index.m3u8
+#EXTINF:-1,RTU
+http://177.234.247.66:8888/play/a01p/index.m3u8
+#EXTINF:-1,Seæal Colombia
+http://177.234.247.66:8888/play/a075/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0ev.png",Seæal Colombia HD
+http://177.93.41.134:4000/play/a0ev/index.m3u8
+#EXTINF:-1,Seæal Colombia HD
+http://177.234.247.66:8888/play/a02k/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a05k.png",SEMILLITAS
+http://177.53.153.20:8001/play/a05k/index.m3u8
+#EXTINF:-1,Senal Colombia
+http://190.61.43.118:45000/play/a03b
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0db.png",Senal Colombia
+http://177.93.41.134:4000/play/a0db/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a01p.png",Sextreme
+http://177.53.153.20:8001/play/a01p/index.m3u8
+#EXTINF:-1,Show Ven TV
+http://200.59.188.3:8000/play/a090
+#EXTINF:-1,Sin Limites
+http://200.59.188.3:8000/play/a084
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a00l.png",SOL TV HD
+http://177.53.153.20:8001/play/a00l/index.m3u8
+#EXTINF:-1,SONY
+http://204.157.251.250:8000/play/a07f/index.m3u8
+#EXTINF:-1,SONY Comp
+http://200.59.188.3:8000/play/a0ca
+#EXTINF:-1,Sony HD
+http://200.59.188.3:8000/play/a00g
+#EXTINF:-1,Sony HD
+http://200.116.199.180:8000/play/a03l
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a03x.png",Sony HD
+http://177.93.41.134:4000/play/a03x/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a01t.png",Sony HD
+http://177.53.153.20:8001/play/a01t/index.m3u8
+#EXTINF:-1,Sony HD
+http://177.234.247.66:8888/play/a007/index.m3u8
+#EXTINF:-1,SONY HD
+http://204.157.251.250:8000/play/a07u/index.m3u8
+#EXTINF:-1,Sony Movies
+http://177.234.247.66:8888/play/a01l/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a06i.png",Sony Movies HD
+http://177.53.153.20:8001/play/a06i/index.m3u8
+#EXTINF:-1,Space
+http://200.59.188.3:8000/play/a03v
+#EXTINF:-1,Space HD
+http://200.59.188.3:8000/play/a00j
+#EXTINF:-1,Space HD
+http://200.116.199.180:8000/play/a03o
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a04y.png",Space HD
+http://177.93.41.134:4000/play/a04y/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a01w.png",Space HD
+http://177.53.153.20:8001/play/a01w/index.m3u8
+#EXTINF:-1,Space HD
+http://177.234.247.66:8888/play/a00a/index.m3u8
+#EXTINF:-1,SPACE HD
+http://204.157.251.250:8000/play/a08w/index.m3u8
+#EXTINF:-1,STAR CHANNEL
+http://204.157.251.250:8000/play/a08b/index.m3u8
+#EXTINF:-1,STAR CHANNEL
+http://190.61.43.118:45000/play/a05h
+#EXTINF:-1,STAR CHANNEL
+http://200.59.188.3:8000/play/a05f
+#EXTINF:-1,STAR CHANNEL HD
+http://204.157.251.250:8000/play/a07s/index.m3u8
+#EXTINF:-1,STAR CHANNEL HD
+http://200.59.188.3:8000/play/a01g
+#EXTINF:-1,STAR CHANNEL HD
+http://200.59.188.3:8000/play/a02v
+#EXTINF:-1,STAR CHANNEL HD
+http://200.116.199.180:8000/play/a04q
+#EXTINF:-1,STAR CHANNEL HD
+http://200.116.199.180:8000/play/a042
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a04c.png",STAR CHANNEL HD
+http://177.93.41.134:4000/play/a04c/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a022.png",STAR CHANNEL HD
+http://177.53.153.20:8001/play/a022/index.m3u8
+#EXTINF:-1,STAR CHANNEL HD
+http://177.234.247.66:8888/play/a019/index.m3u8
+#EXTINF:-1,STAR TVE HD
+http://200.59.188.3:8000/play/a025
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03g.png",STAR TVE HD
+http://177.53.153.20:8001/play/a03g/index.m3u8
+#EXTINF:-1,STAR TVE HD
+http://177.234.247.66:8888/play/a02d/index.m3u8
+#EXTINF:-1,Stingray Concerts HD
+http://200.59.188.3:8000/play/a02j
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03u.png",Stingray Concerts HD
+http://177.53.153.20:8001/play/a03u/index.m3u8
+#EXTINF:-1,Stingray Concerts HD
+http://177.234.247.66:8888/play/a02r/index.m3u8
+#EXTINF:-1,Studio Universal
+http://204.157.251.250:8000/play/a08p/index.m3u8
+#EXTINF:-1,Studio Universal
+http://200.59.188.3:8000/play/a06r
+#EXTINF:-1,Studio Universal HD
+http://200.59.188.3:8000/play/a024
+#EXTINF:-1,Studio Universal HD
+http://200.116.199.180:8000/play/a04f
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03f.png",Studio Universal HD
+http://177.53.153.20:8001/play/a03f/index.m3u8
+#EXTINF:-1,Studio Universal HD
+http://177.234.247.66:8888/play/a02c/index.m3u8
+#EXTINF:-1,Sun Channel HD
+http://200.59.188.3:8000/play/a01c
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0e2.png",Sun Channel HD
+http://177.93.41.134:4000/play/a0e2/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02n.png",Sun Channel HD
+http://177.53.153.20:8001/play/a02n/index.m3u8
+#EXTINF:-1,Sun Channel HD
+http://177.234.247.66:8888/play/a015/index.m3u8
+#EXTINF:-1,SyFy
+http://204.157.251.250:8000/play/a07j/index.m3u8
+#EXTINF:-1,SyFy
+http://200.59.188.3:8000/play/a05q
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a08b.png",SyFy
+http://177.53.153.20:8001/play/a08b/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0bb.png",TAURUS TV
+http://177.53.153.20:8001/play/a0bb/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0el.png",TBN Enlace
+http://177.53.153.20:8001/play/a0el/index.m3u8
+#EXTINF:-1,TC Televisiðn
+http://177.234.247.66:8888/play/a01q/index.m3u8
+#EXTINF:-1,TCM
+http://190.61.43.118:45000/play/a04a
+#EXTINF:-1,TCM
+http://200.59.188.3:8000/play/a05g
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a07n.png",TCM
+http://177.53.153.20:8001/play/a07n/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a04z.png",TD+2 HD CR
+http://177.53.153.20:8001/play/a04z/index.m3u8
+#EXTINF:-1,Teen Nick
+http://177.234.247.66:8888/play/a06g/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a068.png",Teen Nick HD
+http://177.53.153.20:8001/play/a068/index.m3u8
+#EXTINF:-1,Teleantioquia
+http://190.61.43.118:45000/play/a03i
+#EXTINF:-1,Teleantioquia
+http://177.234.247.66:8888/play/a05n/index.m3u8
+#EXTINF:-1,Telecafe
+http://190.61.43.118:45000/play/a03l
+#EXTINF:-1,Telecafe
+http://177.234.247.66:8888/play/a07m/index.m3u8
+#EXTINF:-1,Telecaribe
+http://190.61.43.118:45000/play/a03k
+#EXTINF:-1,Telecaribe
+http://177.234.247.66:8888/play/a07k/index.m3u8
+#EXTINF:-1,TelefØ
+http://177.234.247.66:8888/play/a07d/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0bu.png",Telehit HD
+http://177.53.153.20:8001/play/a0bu/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0dj.png",Teleislas
+http://177.93.41.134:4000/play/a0dj/index.m3u8
+#EXTINF:-1,Telemundo
+http://190.61.43.118:45000/play/a049
+#EXTINF:-1,Telemundo
+http://200.59.188.3:8000/play/a07p
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0bj.png",Telemundo
+http://177.93.41.134:4000/play/a0bj/index.m3u8
+#EXTINF:-1,Telemundo
+http://177.234.247.66:8888/play/a06i/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a06f.png",Telemundo HD
+http://177.53.153.20:8001/play/a06f/index.m3u8
+#EXTINF:-1,TELENOSTALGIA
+http://200.116.199.180:8000/play/a066
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0ct.png",Telenovelas
+http://177.53.153.20:8001/play/a0ct/index.m3u8
+#EXTINF:-1,Telenovelas
+http://177.234.247.66:8888/play/a06m/index.m3u8
+#EXTINF:-1,Telepacifico
+http://190.61.43.118:45000/play/a03j
+#EXTINF:-1,Telepacifico
+http://177.234.247.66:8888/play/a05m/index.m3u8
+#EXTINF:-1,Telesur
+http://177.234.247.66:8888/play/a05l/index.m3u8
+#EXTINF:-1,TELESUR
+http://200.59.188.3:8000/play/a08o
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0cd.png",TELESUR
+http://177.53.153.20:8001/play/a0cd/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0cw.png",TELESYSTEM
+http://177.53.153.20:8001/play/a0cw/index.m3u8
+#EXTINF:-1,Teletrak
+http://177.234.247.66:8888/play/a070/index.m3u8
+#EXTINF:-1,Televen
+http://200.59.188.3:8000/play/a097
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a094.png",Tigo Sports HD
+http://177.53.153.20:8001/play/a094/index.m3u8
+#EXTINF:-1,TLC
+http://204.157.251.250:8000/play/a07n/index.m3u8
+#EXTINF:-1,TLC
+http://190.61.43.118:45000/play/a042
+#EXTINF:-1,TLC
+http://200.59.188.3:8000/play/a07k
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0be.png",TLC
+http://177.93.41.134:4000/play/a0be/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a08f.png",TLC
+http://177.53.153.20:8001/play/a08f/index.m3u8
+#EXTINF:-1,TLC
+http://177.234.247.66:8888/play/a05s/index.m3u8
+#EXTINF:-1,TLC SER
+http://200.116.199.180:8000/play/a06k
+#EXTINF:-1,TLT
+http://200.59.188.3:8000/play/a098
+#EXTINF:-1,TLT
+http://177.234.247.66:8888/play/a074/index.m3u8
+#EXTINF:-1,TNT HD
+http://200.59.188.3:8000/play/a010
+#EXTINF:-1,TNT HD
+http://200.116.199.180:8000/play/a03t
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a019.png",TNT HD
+http://177.93.41.134:4000/play/a019/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02b.png",TNT HD
+http://177.53.153.20:8001/play/a02b/index.m3u8
+#EXTINF:-1,TNT HD
+http://177.234.247.66:8888/play/a00s/index.m3u8
+#EXTINF:-1,TNT Novelas HD
+http://190.61.43.118:45000/play/a06u
+#EXTINF:-1,TNT Novelas HD
+http://200.59.188.3:8000/play/a02r
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a09y.png",TNT Novelas HD
+http://177.93.41.134:4000/play/a09y/index.m3u8
+#EXTINF:-1,TNT Novelas HD
+http://177.234.247.66:8888/play/a030/index.m3u8
+#EXTINF:-1,TNT Series HD
+http://190.61.43.118:45000/play/a01j
+#EXTINF:-1,TNT Series HD
+http://200.59.188.3:8000/play/a01n
+#EXTINF:-1,TNT Series HD
+http://200.116.199.180:8000/play/a048
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0ea.png",TNT Series HD
+http://177.93.41.134:4000/play/a0ea/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02y.png",TNT Series HD
+http://177.53.153.20:8001/play/a02y/index.m3u8
+#EXTINF:-1,TNT Series HD
+http://177.234.247.66:8888/play/a01g/index.m3u8
+#EXTINF:-1,TNT SPORTS 2
+http://177.234.247.66:8888/play/a07e/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a01x.png",TNT SPORTS HD
+http://177.53.153.20:8001/play/a01x/index.m3u8
+#EXTINF:-1,Tooncast
+http://204.157.251.250:8000/play/a07d/index.m3u8
+#EXTINF:-1,Tooncast
+http://190.61.43.118:45000/play/a03s
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a085.png",Tooncast
+http://177.53.153.20:8001/play/a085/index.m3u8
+#EXTINF:-1,Tooncast
+http://177.234.247.66:8888/play/a05r/index.m3u8
+#EXTINF:-1,Trece
+http://190.61.43.118:45000/play/a03m
+#EXTINF:-1,TRO
+http://190.61.43.118:45000/play/a03d
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0di.png",TRO
+http://177.93.41.134:4000/play/a0di/index.m3u8
+#EXTINF:-1,TRUTV HD
+http://200.116.199.180:8000/play/a05d
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02k.png",TRUTV HD
+http://177.53.153.20:8001/play/a02k/index.m3u8
+#EXTINF:-1,TRUTV HD
+http://177.234.247.66:8888/play/a011/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0ce.png",TURBO MIX CAJAMARCA
+http://177.53.153.20:8001/play/a0ce/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a00x.png",TV PERU
+http://177.53.153.20:8001/play/a00x/index.m3u8
+#EXTINF:-1,TV PERU
+http://177.234.247.66:8888/play/a06d/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a034.png",TV+ HD
+http://177.53.153.20:8001/play/a034/index.m3u8
+#EXTINF:-1,TV+ HD
+http://177.234.247.66:8888/play/a046/index.m3u8
+#EXTINF:-1,TVChile
+http://204.157.251.250:8000/play/a061/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a04o.png",TVChile
+http://177.53.153.20:8001/play/a04o/index.m3u8
+#EXTINF:-1,TVE
+http://204.157.251.250:8000/play/a08s/index.m3u8
+#EXTINF:-1,TVE
+http://200.59.188.3:8000/play/a05n
+#EXTINF:-1,TVE
+http://177.234.247.66:8888/play/a06n/index.m3u8
+#EXTINF:-1,TVES
+http://200.59.188.3:8000/play/a08n
+#EXTINF:-1,TVFANB
+http://200.59.188.3:8000/play/a08y
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a026.png",TVN HD
+http://177.53.153.20:8001/play/a026/index.m3u8
+#EXTINF:-1,TVN HD
+http://177.234.247.66:8888/play/a00n/index.m3u8
+#EXTINF:-1,TyC Sports HD
+http://200.116.199.180:8000/play/a04n
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0f1.png",TyC Sports HD
+http://177.93.41.134:4000/play/a0f1/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03y.png",TyC Sports HD
+http://177.53.153.20:8001/play/a03y/index.m3u8
+#EXTINF:-1,Universal
+http://204.157.251.250:8000/play/a08k/index.m3u8
+#EXTINF:-1,Universal
+http://200.59.188.3:8000/play/a05a
+#EXTINF:-1,UNIVERSAL CHANNEL HD
+http://200.59.188.3:8000/play/a01h
+#EXTINF:-1,UNIVERSAL CHANNEL HD
+http://200.116.199.180:8000/play/a043
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a01g.png",UNIVERSAL CHANNEL HD
+http://177.93.41.134:4000/play/a01g/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a02s.png",UNIVERSAL CHANNEL HD
+http://177.53.153.20:8001/play/a02s/index.m3u8
+#EXTINF:-1,UNIVERSAL CHANNEL HD
+http://177.234.247.66:8888/play/a01a/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0aw.png",UNIVERSAL CINEMA ESTE HD
+http://177.53.153.20:8001/play/a0aw/index.m3u8
+#EXTINF:-1,Universal Cinema SD
+http://190.61.43.118:45000/play/a05x
+#EXTINF:-1,Universal Cinema SD
+http://200.59.188.3:8000/play/a06u
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a09h.png",UNIVERSAL COMEDY HD
+http://177.53.153.20:8001/play/a09h/index.m3u8
+#EXTINF:-1,Universal Comedy SD
+http://190.61.43.118:45000/play/a06k
+#EXTINF:-1,Universal Comedy SD
+http://200.59.188.3:8000/play/a06v
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a09g.png",UNIVERSAL CRIME HD
+http://177.53.153.20:8001/play/a09g/index.m3u8
+#EXTINF:-1,Universal Premiere SD
+http://190.61.43.118:45000/play/a05w
+#EXTINF:-1,Universal Premiere SD
+http://200.59.188.3:8000/play/a06t
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a09f.png",UNIVERSAL REALITY HD
+http://177.53.153.20:8001/play/a09f/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0au.png",Univision HD
+http://177.53.153.20:8001/play/a0au/index.m3u8
+#EXTINF:-1,Venevision
+http://200.59.188.3:8000/play/a095
+#EXTINF:-1,Venevision HD
+http://200.59.188.3:8000/play/a0ak
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a01o.png",Venus
+http://177.53.153.20:8001/play/a01o/index.m3u8
+#EXTINF:-1,Via X
+http://177.234.247.66:8888/play/a06w/index.m3u8
+#EXTINF:-1,Via X Esports
+http://177.234.247.66:8888/play/a01m/index.m3u8
+#EXTINF:-1,Via X Esports
+http://177.234.247.66:8888/play/a06z/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0bf.png",ViaX
+http://177.93.41.134:4000/play/a0bf/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0c9.png",VISION TV
+http://177.53.153.20:8001/play/a0c9/index.m3u8
+#EXTINF:-1,Vive TV
+http://200.59.188.3:8000/play/a08m
+#EXTINF:-1,VPACO TV
+http://200.59.188.3:8000/play/a09d
+#EXTINF:-1,VTV
+http://200.59.188.3:8000/play/a08l
+#EXTINF:-1,Warner
+http://204.157.251.250:8000/play/a07g/index.m3u8
+#EXTINF:-1,Warner
+http://190.61.43.118:45000/play/a05o
+#EXTINF:-1,Warner
+http://200.59.188.3:8000/play/a070
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0b6.png",Warner
+http://177.93.41.134:4000/play/a0b6/index.m3u8
+#EXTINF:-1,Warner Channel HD
+http://200.59.188.3:8000/play/a00h
+#EXTINF:-1,Warner Channel HD
+http://200.116.199.180:8000/play/a03m
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a06c.png",Warner Channel HD
+http://177.93.41.134:4000/play/a06c/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a01u.png",Warner Channel HD
+http://177.53.153.20:8001/play/a01u/index.m3u8
+#EXTINF:-1,Warner Channel HD
+http://177.234.247.66:8888/play/a008/index.m3u8
+#EXTINF:-1,WARNER HD
+http://204.157.251.250:8000/play/a07t/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a08l.png",WARNER HD
+http://177.53.153.20:8001/play/a08l/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a00j.png",WILLAX
+http://177.53.153.20:8001/play/a00j/index.m3u8
+#EXTINF:-1,Win
+http://190.61.43.118:45000/play/a067
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a0eg.png",WIN SPORTS + HD M3U
+http://177.53.153.20:8001/play/a0eg/index.m3u8
+#EXTINF:-1,Win Sports HD
+http://200.59.188.3:8000/play/a00n
+#EXTINF:-1,Win Sports HD
+http://200.116.199.180:8000/play/a03q
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a06i.png",Win Sports HD
+http://177.93.41.134:4000/play/a06i/index.m3u8
+#EXTINF:-1,Win Sports HD
+http://177.234.247.66:8888/play/a00e/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0f6.png",Win Sports+
+http://177.93.41.134:4000/play/a0f6/index.m3u8
+#EXTINF:-1,Win Sports+ HD
+http://200.59.188.3:8000/play/a028
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a03j.png",Win Sports+ HD
+http://177.53.153.20:8001/play/a03j/index.m3u8
+#EXTINF:-1,WUAN+
+http://177.234.247.66:8888/play/a01z/index.m3u8
+#EXTINF:-1,-Zaracay
+http://177.234.247.66:8888/play/a08l/index.m3u8
+#EXTINF:-1,Zona Latina
+http://200.59.188.3:8000/play/a05d
+#EXTINF:-1,Zona Latina
+http://177.234.247.66:8888/play/a06v/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.93.41.134:4000/playlist/tvg-logo/a0dh.png",Zoom
+http://177.93.41.134:4000/play/a0dh/index.m3u8
+#EXTINF:-1,ZooMoo
+http://204.157.251.250:8000/play/a05y/index.m3u8
+#EXTINF:-1 tvg-logo="http://177.53.153.20:8001/playlist/tvg-logo/a04l.png",ZooMoo
+http://177.53.153.20:8001/play/a04l/index.m3u8
+#EXTINF:-1,-ZooMoo
+http://177.234.247.66:8888/play/a087/index.m3u8

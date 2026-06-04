@@ -1,0 +1,77 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkWwQH5/ABYA-YALA-HD.jpg",ABYA YALA TV HD
+https://master.tucableip.com/abyayalatv/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Bolivia TV 7.2
+https://video1.getstreamhosting.com:1936/8224/8224/chunklist_w2132706238.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mqT0HCX/CINERAMA-HD.jpg",CINERAMA TV HD
+https://5d00db0e0fcd5.streamlock.net/7062/7062/chunklist_w918630864.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/p3B7tSd/bolivia-hd-04.jpg",COSMOS TV HD
+https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/H7MQY1v/EL-TRECE-HD.jpg",EL TRECE HD
+https://live-01-02-eltrece.vodgc.net/eltrecetv/tracks-v3a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/vd2hpm7/EWNT-HD.jpg",EWTN HD
+https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/ss8djzjv/720/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/L5KcG5D/EXITOSA-HD.jpg",EXITOSA TV HD
+https://streamtv.onliv3.online:1936/exito-tv/exito-tv/chunklist_w2055165394.m3u8
+#EXTINF:-1,FORO TV HD
+https://channel02-notusa.akamaized.net/hls/live/2023914-b/event01/index_5.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/myw6vj2/foro-tv.jpg",FORO TV HD
+https://channel02-notusa.akamaized.net/hls/live/2023914-b/event01/index_6.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/26n5n3t/FTV-HD.jpg",FTV HD
+https://master.tucableip.com//ftv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jZ8WjZg/GARAGE-TV-HD.jpg",GARAGE TV HD
+https://stream1.sersat.com/hls/garagetv.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/dVfPMD5s/gogoplay-Bol-Fhd12.jpg",GOGOPLAY TV HD
+https://rpn3.bozztv.com/ssh101/ssh101/gogoplay/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sxhdVLHw/Gogogo-Play-Bolivia23.jpg",GOGOPLAY TV HD
+https://tgn.bozztv.com/ssh101/ssh101/gogoplay/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/MMGhvkY/GRACIA-TV-HD.jpg",GRACIA TV HD
+https://v4.tustreaming.cl/graciatv/tracks-v1a1/mono.m3u8
+#EXTINF:-1,LOGOS TV KIDS
+https://streamer1.streamhost.org/salive/logoskidsH/chunklist_w1199347001.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/q50cC4c/LOGOS-TV-KIDS-HD.jpg",LOGOS TV KIDS
+https://streamer1.streamhost.org/salive/logoskidsH/chunklist_w578670889.m3u8
+#EXTINF:-1,OLDIES HITS HD
+https://video01.logicahost.com.br/oldieshits/oldieshits/chunklist_w1077940956.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/wWFSQjq/OLD-HITS-HD.jpg",OLDIES HITS HD
+https://video01.logicahost.com.br/oldieshits/oldieshits/chunklist_w1473918254.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/p3B7tSd/bolivia-hd-04.jpg",PANDAMAX TV HD
+https://stream.wifiexpert.cl/telenorte/pandamaxch/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/p3B7tSd/bolivia-hd-04.jpg",PLANET TV FAMILY HD
+https://scl.edge.grupoz.cl/planetatvkids/live/chunklist_w1498398425.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0mchcCP/PLANETA-KIDS-HD.jpg",PLANETA TV KIDS HD
+https://tls-cl.cdnz.cl/planetatvkids/live/chunklist_w1512543000.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/85Mdq13/PLANETA-MOVIES-HD.jpg",PLANETA TV MOVIES
+https://scl.edge.grupoz.cl/movie/live/chunklist_w1169082194.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/PxmLSpY/PLANETA-MUSIC-HD.jpg",PLANETA TV MUSIC HD
+https://scl.edge.grupoz.cl/music/live/chunklist_w1753693563.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/P5JqpHF5/HD-cctvboliviacanalhd.jpg",RED CCTV HD
+https://solo.disfrutaenlared.com:1936/redcctv/redcctv/chunklist_w1479110323.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RFFytkkn/DTV-BOLVIA-NEW-HD.jpg",RED DTV HD
+https://master.tucableip.com//dtvsc/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/S7BPf6X/RETRO-MAGICO-HD.jpg",RETRO MAGICO HD
+https://250weu.bozztv.com/ssh101/ssh101/retromagicochnl/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/p3B7tSd/bolivia-hd-04.jpg",RETRO PLUS CLASICOS HD
+https://video06.logicahost.com.br/retroplustv/retroplustv/chunklist_w1089831923.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Ht6Tyck/retroplushd.jpg",RETRO PLUS HD
+https://video06.logicahost.com.br/retroplustv/retroplustv/chunklist_w1199841545.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/g6g1XBv/24-H-NOTICIAS-HD.jpg",RTVE 24HRS HD [NOT 24/7]
+https://rtvelivestream-clnx.rtve.es/rtvesec/24h/24h_main_720.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FHmSwFmz/SE-AL-COLOMBIA-HD.jpg",SEÑAL COLOMBIA HD
+https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/chunklist_b1500000.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/p3B7tSd/bolivia-hd-04.jpg",SPECTRUM TV HD
+https://panel.miplay.cl:8081/spectrumchannel/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7bHXdGh/TELESUR-SD-NEW.jpg",TELESUR SD
+https://cdnesmain.telesur.ultrabase.net/mbliveMain/480p/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9qdPHHh/TOP-LATINO-HD.jpg",TOP LATINO TV HD
+https://5cefcbf58ba2e.streamlock.net:543/tltvweb/latin-tv.stream/chunklist_w1810609307.m3u8
+#EXTINF:-1,TV Latina Canal 42 (720p) [Not 24/7]
+https://master.tucableip.com/live/tvlatinamontero/playlist.m3u8
+#EXTINF:-1,TV LATINA HD
+https://master.tucableip.com/live/tvlatinamontero/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vmsJJtQB/VCLASSIC-HD.jpg",V CLASSIC TV HD
+https://5eaccbab48461.streamlock.net:1936/8112/8112/chunklist_w1445038685.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5MtX4sV/VC-MUSIC-CRISTIANA.jpg",VC MUSICA CRISTIANA HD
+https://panel.tvstream.cl:1936/8024/8024/chunklist_w840122950.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3MmSdpK/VCLASIC-HD.jpg",VCLASSIC TROPICAL HD
+https://5eaccbab48461.streamlock.net:1936/8222/8222/chunklist_w1403848851.m3u8

@@ -1,0 +1,73 @@
+#EXTM3U
+#EXTINF:-1,88 Stereo
+http://k3.usastreams.com/CableLatino/88stereo/HasBahCa.m3u8
+#EXTINF:-1,Canal 8 (720p)
+http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
+#EXTINF:-1,Canal 9 TV Sur
+http://tv.ticosmedia.com:1935/TVSUR/TVSUR/master.m3u8
+#EXTINF:-1,Canal 14 TVN TV Norte
+http://tvn.obix.tv:1935/TVN/CH14.stream_720p/chunklist_w853617232.m3u8
+#EXTINF:-1,Canal 42 Extrema TV
+http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/master.m3u8
+#EXTINF:-1,Canal 88 Stereo
+http://k3.usastreams.com:1935/CableLatino/88stereo/playlist.m3u8
+#EXTINF:-1,Canal 88 Stereo (720p) [Not 24/7]
+http://k3.usastreams.com:1935/CableLatino/88stereo/HasBahCa.m3u8
+#EXTINF:-1,CANAL 88 STEREO COSTA RICA
+http://k3.usastreams.com:1935/CableLatino/88stereo/chunklist_w1223558379.m3u8
+#EXTINF:-1,Colosal TV - Corredor
+http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/playlist.m3u8
+#EXTINF:-1,Extrema TV
+http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
+#EXTINF:-1,Extrema TV | CR
+https://livestreamcdn.net:444/ExtremaTV/ExtremaTV/playlist.m3u8
+#EXTINF:-1,FUTV CR
+http://204.157.251.250:8000/play/a07x/index.m3u8
+#EXTINF:-1,FUTV CR
+http://45.167.3.81:45000/play/a04p/index.m3u8
+#EXTINF:-1,FUTV CR
+http://138.59.177.34:8000/play/a05z/index.m3u8
+#EXTINF:-1,FUTV HD CR
+http://45.167.3.81:45000/play/a05p/index.m3u8
+#EXTINF:-1,FUTV HD CR
+http://138.59.177.34:8000/play/a06z/index.m3u8
+#EXTINF:-1,Multimedios Costa Rica (720p)
+https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
+#EXTINF:-1,Nicoya TV - Nicoya
+http://k4.usastreams.com/nicoyatv/nicoyatv/playlist.m3u8
+#EXTINF:-1,San Jose TV
+https://rtmp.info/sanjosetv/envivo/chunks.m3u8
+#EXTINF:-1,STV - Ignota
+http://tiquiciatv.com:1935/stv/web/chunklist_w915494086.m3u8
+#EXTINF:-1,STV El Canal Familiar
+http://tiquiciatv.com:1935/stv/web/playlist.m3u8
+#EXTINF:-1,TD+2 HD CR
+http://204.157.251.250:8000/play/a06c/index.m3u8
+#EXTINF:-1,TD+2 HD CR
+http://138.59.177.34:8000/play/a014/index.m3u8
+#EXTINF:-1,TD+HD CR
+http://204.157.251.250:8000/play/a06b/index.m3u8
+#EXTINF:-1,TD+HD CR
+http://138.59.177.34:8000/play/a013/index.m3u8
+#EXTINF:-1,Tele Uno (720p) [Not 24/7]
+http://tv.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8
+#EXTINF:-1,TS TeleSistema
+http://k4.usastreams.com/ARBtv/ARBtv/playlist.m3u8
+#EXTINF:-1,TV Direct 13 - Willemstad
+https://edge1.tvdirect13.com/live/playlist.m3u8
+#EXTINF:-1,TV Santa Cruz
+https://rtmp.info/tvsantacruz/envivo/chunklist_w2018826808.m3u8
+#EXTINF:-1,TV Sur Canal 14
+https://5bf8041cb3fed.streamlock.net/TVSURCANAL14/TVSURCANAL14/playlist.m3u8
+#EXTINF:-1,TV SUR CANAL 14
+https://5bf8041cb3fed.streamlock.net/TVSURCANAL14/TVSURCANAL14/chunklist_w1021985413.m3u8
+#EXTINF:-1,TV Sur Canal 14 (720p)
+https://5bf8041cb3fed.streamlock.net/TVSURCANAL14/TVSURCANAL14/HasBahCa.m3u8
+#EXTINF:-1,Tv Sur Canal 14 | CR
+https://5bf8041cb3fed.streamlock.net:443/TVSURCANAL14/TVSURCANAL14/playlist.m3u8
+#EXTINF:-1,Urbano TV | CR
+https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
+#EXTINF:-1,Video Tour Channel
+http://k4.usastreams.com/videotour/videotour/chunklist_w1141796442.m3u8
+#EXTINF:-1,VoiceOver Radio TV
+https://cloudvideo.servers10.com:8081/8198/index.m3u8

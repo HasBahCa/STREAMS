@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1,BLTV
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
+#EXTINF:-1,Canal U | AR
+https://stream.arcast.live/canalu/canalu/playlist.m3u8
+#EXTINF:-1,Mi TV
+https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
+#EXTINF:-1,MI TV
+https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
+#EXTINF:-1,NTD TV
+https://ntd02.akamaized.net/HD-NY/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Obedira TV
+https://59ce1298bfb98.streamlock.net/obediratv/obediratv/playlist.m3u8
+#EXTINF:-1,Tastemade Español
+https://tastemadees16intl-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1,Tastemade Español
+https://tastemadees16intl-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1,TDC TV Santa Fe
+https://5e7cdf2370883.streamlock.net/tdconline/tdconline/playlist.m3u8
+#EXTINF:-1,Teleamazonas
+https://vid.trvdp.com/media/9b2e3ca9de9344fdeebd980ccf9ed4d17a028c2d/hls/9b2e3ca9de9344fdeebd980ccf9ed4d17a028c2d_480.m3u8
+#EXTINF:-1,TV Camara
+http://stream2.camara.leg.br:8134/tv1/manifest.m3u8
+#EXTINF:-1,Venus Media
+https://rds3gen.desdeparaguay.net/venusmedia/venusmedia/chunklist_w1962805979.m3u8?k=efa83de3f8c0f98747b277368901e8c4cc7fe3da3b8bd12b2d2f6a882f3dd72f&exp=1659668575

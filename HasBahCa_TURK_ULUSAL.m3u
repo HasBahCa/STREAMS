@@ -1,0 +1,423 @@
+#EXTM3U
+#EXTINF:-1,24
+https://mn-nl.mncdn.com/kanal24/kanal24.smil/chunklist.m3u8
+#EXTINF:-1,24
+https://kanal24.blutv.com/blutv_kanal24_live/live.m3u8
+#EXTINF:-1,24
+https://mn-nl.mncdn.com/kanal24/kanal24.smil/chunklist_b896000.m3u8
+#EXTINF:-1,24 TV
+https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/chunklist_b896000.m3u8
+#EXTINF:-1,24 TV
+http://canli.haber365.com.tr/tr/24tv/index.m3u8
+#EXTINF:-1,24 TV (yedek)
+https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
+#EXTINF:-1,24 TV HD
+https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8
+#EXTINF:-1,360
+https://turkmedya-live.ercdn.net/tv360/tv360_720p.m3u8
+#EXTINF:-1,360
+https://tv.ensonhaber.com/tv360/tv360.m3u8
+#EXTINF:-1,360
+http://hw1.jemtv.com/app/360tv/playlist.m3u8
+#EXTINF:-1,360 (backup)
+https://360tv.blutv.com/blutv_360tv_live/live.m3u8
+#EXTINF:-1,360 TV
+https://360tv.blutv.com/blutv_360tv_live/live_720p2000000kbps/index.m3u8
+#EXTINF:-1,360 TV
+http://canli.haber365.com.tr/tr/360tv/index.m3u8
+#EXTINF:-1,360 TV (720p) [Not 24/7]
+https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+#EXTINF:-1,A SPOR
+https://bozztv.com/inim03/live1/aspor/playlist.m3u8
+#EXTINF:-1,A SPOR
+http://hw1.jemtv.com/app/ASporHD/playlist.m3u8
+#EXTINF:-1,A2
+http://stream.tvcdn.net/eglence/a2.m3u8
+#EXTINF:-1,AKIT TV
+http://akittv-live.ercdn.net/akittv/akittv.m3u8
+#EXTINF:-1,AKIT TV
+https://akittv-live.ercdn.net/akittv/akittv_720p.m3u8
+#EXTINF:-1,AKIT TV
+https://akittv-live.ercdn.net/akittv/akittv_360p.m3u8
+#EXTINF:-1,ATV
+http://gineu8.bozztv.com/gin-trn09/gin-atvv/index.m3u8
+#EXTINF:-1,ATV
+http://hw1.jemtv.com/app/ATVHD/playlist.m3u8
+#EXTINF:-1,ATV (backup)
+https://bozztv.com/inim03/live1/atv-tv/playlist.m3u8
+#EXTINF:-1,BENGU TURK
+https://tv.ensonhaber.com/benguturk/benguturk_720p.m3u8
+#EXTINF:-1,BENGÜTÜRK TV (720p) [Not 24/7]
+https://tv.ensonhaber.com/benguturk/benguturk.m3u8
+#EXTINF:-1,BEYAZ TV
+https://beyaztv.blutv.com/blutv_beyaztv_live/live_720p2000000kbps/index.m3u8
+#EXTINF:-1,BEYAZ TV
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
+#EXTINF:-1,BEYAZ TV
+https://beyaztv.blutv.com/blutv_beyaztv_live/live.m3u8
+#EXTINF:-1,BEYAZ TV
+http://hw1.jemtv.com/app/beyaz/playlist.m3u8
+#EXTINF:-1,BEYAZ TV
+http://stream.tvcdn.net/ulusal/beyaz-tv.m3u8
+#EXTINF:-1,BEYAZ TV HD
+https://beyaztv.daioncdn.net/beyaztv/beyaztv.m3u8?app=fcd5c66b-da9d-44ba-a410-4f34805c397d
+#EXTINF:-1,BİR TV
+https://live.artidijitalmedya.com/artidijital_birtv/birtv/playlist.m3u8
+#EXTINF:-1,BLOOMBERG HT
+https://bloomberght-live.daioncdn.net/bloomberght/bloomberght.m3u8
+#EXTINF:-1,BLOOMBERG HT
+https://ciner-live.daioncdn.net/bloomberght/bloomberght_720p.m3u8
+#EXTINF:-1,BLOOMBERG HT
+https://canli.haber365.com.tr/tr/bloomberght/index.m3u8
+#EXTINF:-1,BLOOMBERG HT
+https://ciner.daioncdn.net/bloomberght/bloomberght_720p.m3u8
+#EXTINF:-1,BLOOMBERG HT
+https://bloomberght-live.daioncdn.net/bloomberght/bloomberght_720p.m3u8
+#EXTINF:-1,BLOOMBERG HT
+http://hw1.jemtv.com/app/bloomberght/playlist.m3u8
+#EXTINF:-1,Bloomberg HT (720p) [Not 24/7]
+https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
+#EXTINF:-1,BLOOMBERG HT (yedek)
+https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8
+#EXTINF:-1,CARTOON NETWORK
+https://cartoonnetwork.blutv.com/blutv_cartoonnetwork/live_720p2000000kbps/index.m3u8
+#EXTINF:-1,CARTOON NETWORK TR
+https://cartoonnetwork.blutv.com/blutv_cartoonnetwork/live.m3u8
+#EXTINF:-1,CINE 1
+https://live.artidijitalmedya.com/artidijital_cine1/cine1/playlist.m3u8
+#EXTINF:-1,CNN TURK
+https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/track_0_192/playlist.m3u8
+#EXTINF:-1,CNN TURK FHD
+https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8
+#EXTINF:-1,CNN TÜRK HD
+https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/track_4_1000/playlist.m3u8
+#EXTINF:-1,D MAX SD
+https://dogus-live.daioncdn.net/dmax/dmax.m3u8
+#EXTINF:-1,DHA 1
+https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/chunklist_w630024058.m3u8
+#EXTINF:-1,DHA 2
+https://603c568fccdf5.streamlock.net/live2/dhaweb2/chunklist_w1843782493.m3u8
+#EXTINF:-1,DMAX
+http://dygvideo.dygdigital.com/live/hls/dmaxdai?m3u8
+#EXTINF:-1,DMAX
+http://hw1.jemtv.com/app/Dmax/playlist.m3u8
+#EXTINF:-1,DMAX
+http://stream.tvcdn.net/eglence/dmax.m3u8
+#EXTINF:-1,DMAX (backup)
+https://dmax.blutv.com/blutv_dmax2/live.m3u8
+#EXTINF:-1,DMAX 360p
+https://dogus-live.daioncdn.net/dmax/dmax_360p.m3u8
+#EXTINF:-1,DMAX 720p
+https://dogus-live.daioncdn.net/dmax/dmax_720p.m3u8
+#EXTINF:-1,EKOTURK
+https://ekoturk.blutv.com/blutv_ekoturk2/live_720p2000000kbps/index.m3u8
+#EXTINF:-1,EURO D
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/track_4_1000/playlist.m3u8
+#EXTINF:-1,FASHION ONE
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8
+#EXTINF:-1,FINEST TV
+https://media.finest.tv/dash/live.mpd
+#EXTINF:-1,FOX
+https://bozztv.com/inim03/live1/turkfoxtv/playlist.m3u8
+#EXTINF:-1,Fox TV
+https://foxtv.blutv.com/blutv_foxtv_live/live.m3u8
+#EXTINF:-1,GS TV
+https://owifavo5.rocketcdn.com/gstv/gstv.smil/chunklist.m3u8
+#EXTINF:-1,GS TV HD
+https://owifavo5.rocketcdn.com/gstv/gstv.smil/master.m3u8
+#EXTINF:-1,GS TV HD
+https://owifavo5.rocketcdn.com/gstv/gstv.smil/chunklist_b1828000_sltur.m3u8
+#EXTINF:-1,HABER TÜRK
+https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV21.m3u8
+#EXTINF:-1,HALK TV
+https://halktv.daioncdn.net/halktv/halktv_1080p.m3u8?app=c86957d3-74a7-44da-9ad2-dc358c769609
+#EXTINF:-1,HALK TV
+https://halktv-live.daioncdn.net/halktv/halktv_1080p.m3u8
+#EXTINF:-1,Halk TV (720p)
+https://halktv.blutv.com/blutv_halktv_live/live.m3u8
+#EXTINF:-1,KANAL 7
+https://kanal7.daioncdn.net/kanal7/kanal7_1080p.m3u8?&app=f99587ad-1637-494d-8255-da35b09d17a1
+#EXTINF:-1,KANAL 7
+https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8
+#EXTINF:-1,KANAL 7
+https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8
+#EXTINF:-1,KANAL 7
+http://hw1.jemtv.com/app/Kanal7/playlist.m3u8
+#EXTINF:-1,KANAL 7 (backup)
+https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?app=f99587ad-1637-494d-8255-da35b09d17a1
+#EXTINF:-1,KANAL 7 HD
+https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
+#EXTINF:-1,KANAL D
+https://demiroren-live.daioncdn.net/kanald/kanald.m3u8
+#EXTINF:-1,KANAL D
+https://gineu10.bozztv.com/gin-36bay4/gt-kanald-2/index.m3u8
+#EXTINF:-1,KANAL D
+https://demiroren.daioncdn.net/kanald/kanald_1080p.m3u8?app=da2109ea-5dfe-4107-89ab-23593336ed61
+#EXTINF:-1,KANAL D
+https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
+#EXTINF:-1,KANAL D
+http://hw1.jemtv.com/app/KanalD/playlist.m3u8
+#EXTINF:-1,KANAL D (backup)
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=da2109ea-5dfe-4107-89ab-23593336ed61
+#EXTINF:-1,KANAL D 480p
+https://demiroren.daioncdn.net/kanald/kanald_480p.m3u8?app=da2109ea-5dfe-4107-89ab-23593336ed61
+#EXTINF:-1,KANAL D 720p
+https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8
+#EXTINF:-1,KANAL D 1080p
+https://demiroren-live.daioncdn.net/kanald/kanald_1080p.m3u8
+#EXTINF:-1,KRT
+https://krt.blutv.com/blutv_krt_live/live.m3u8
+#EXTINF:-1,KRT TV HD
+https://krtdvr.blutv.com/blutv_krt_live_dvr/live_720p2000000kbps/index.m3u8
+#EXTINF:-1,LALEGÜL TV
+https://lbl.netmedya.net/hls/lalegultv.m3u8
+#EXTINF:-1,Lalegül TV (720p) [Not 24/7]
+http://lalegultv.netmedya.net/lalegul-tv/lalegultv.stream/playlist.m3u8
+#EXTINF:-1,NOW
+http://hw1.jemtv.com/app/FoxTurkey/playlist.m3u8
+#EXTINF:-1,NTV
+https://dogus-live.daioncdn.net/ntv/playlist.m3u8
+#EXTINF:-1,NTV
+https://dogus-live.daioncdn.net/ntv/ntv.m3u8
+#EXTINF:-1,NTV
+http://canli.haber365.com.tr/tr/ntv/index.m3u8
+#EXTINF:-1,NTV
+http://hw1.jemtv.com/app/NTVTurkey/playlist.m3u8
+#EXTINF:-1,NTV (backup)
+http://dygvideo.dygdigital.com/live/hls/puhuntvdai?m3u8
+#EXTINF:-1,NTV 720p
+https://dogus-live.daioncdn.net/ntv/ntv_720p.m3u8
+#EXTINF:-1,NTV 720p
+https://dogus.daioncdn.net/ntv/ntv_720p.m3u8
+#EXTINF:-1,NTV SPOR
+http://cdn-ntvspor.yayin.com.tr/ntvspor/ntvspor/playlist.m3u8
+#EXTINF:-1,Semerkand TV
+https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
+#EXTINF:-1,SEMERKAND TV
+https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/DDgq1HlGSgSTJ_0.m3u8
+#EXTINF:-1,SEMERKAND VAV
+http://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_6409fdaa68111.smil/playlist.m3u8
+#EXTINF:-1,SHOW (backup)
+https://bloomberght-live.daioncdn.net/showtv/showtv.m3u8
+#EXTINF:-1,SHOW MAX
+https://raw.githubusercontent.com/ipstreet312/freeiptv/master/ressources/tur/shmax.m3u8
+#EXTINF:-1,SHOW TV
+https://ciner-live.daioncdn.net/showtv/showtv_1080p.m3u8
+#EXTINF:-1,SHOW TV
+http://canli.haber365.com.tr/tr/showtv/index.m3u8
+#EXTINF:-1,SHOW TV
+https://ciner-live.daioncdn.net/showtv/showtv.m3u8
+#EXTINF:-1,SHOW TV
+https://bloomberght-live.daioncdn.net/showtv/showtv_1080p.m3u8
+#EXTINF:-1,SHOW TV
+http://hw1.jemtv.com/app/ShowTV/playlist.m3u8
+#EXTINF:-1,SHOW TV sd
+http://66.160.192.241/showtv/index.m3u8
+#EXTINF:-1,SOZCU TV
+https://szctvdvr.blutv.com/blutv_szctv_dvr/live_720p2000000kbps/index.m3u8
+#EXTINF:-1,SPORTS TV
+https://sportstv.blutv.com/blutv_sportstv2/live_720p2000000kbps/index.m3u8
+#EXTINF:-1,SPORTS TV
+https://sportstv.blutv.com/blutv_sportstv2/live.m3u8
+#EXTINF:-1,SPORTS TV
+https://live.sportstv.com.tr/hls/low/sportstv_hd/index.m3u8
+#EXTINF:-1,STAR
+http://hw1.jemtv.com/app/StarTV/playlist.m3u8
+#EXTINF:-1,STAR
+http://dygvideo.dygdigital.com/live/hls/stardai?m3u8
+#EXTINF:-1,STAR (backup)
+http://dygvideo.dygdigital.com/live/hls/puhustardai?m3u8
+#EXTINF:-1,STAR (backup)
+https://dogus.daioncdn.net/startv/startv.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9
+#EXTINF:-1,Star TV
+https://dogus-live.daioncdn.net/startv/startv_720p.m3u8
+#EXTINF:-1,STAR TV
+https://dogus-live.daioncdn.net/startv/startv.m3u8
+#EXTINF:-1,STAR TV
+https://dogus-live.daioncdn.net/startv/startv_720p.m3u8?app=213fb11b-8814-46c3-8791-f3ed89d70260
+#EXTINF:-1,STAR TV
+http://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9
+#EXTINF:-1,STAR TV
+http://canli.haber365.com.tr/tr/startv/index.m3u8
+#EXTINF:-1,T R T 2
+https://trt2.blutv.com/blutv_trt2/live.m3u8
+#EXTINF:-1,TATLISES TV
+https://live.artidijitalmedya.com/artidijital_tatlisestv/tatlisestv/chunks.m3u8
+#EXTINF:-1,TATLISES TV
+http://waw2.artiyerelmedya.net/tatlisestv/bant1/playlist.m3u8
+#EXTINF:-1,TBMM TV
+https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
+#EXTINF:-1,TBMM TV
+https://meclistv-live.ercdn.net/meclistv/meclistv_720p.m3u8
+#EXTINF:-1,TELE 1
+https://tele1.blutv.com/blutv_tele1_live/live.m3u8
+#EXTINF:-1,TEVE 2
+https://live.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
+#EXTINF:-1,TEVE 2
+https://demiroren-live.daioncdn.net/teve2/teve2.m3u8
+#EXTINF:-1,TEVE 2
+https://live.duhnet.tv/S2/HLS_LIVE/teve2np/track_4_1000/playlist.m3u8
+#EXTINF:-1,TEVE 2
+https://demiroren.daioncdn.net/teve2/teve2_480p.m3u8?app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd
+#EXTINF:-1,TEVE 2
+https://demiroren.daioncdn.net/teve2/teve2_720p.m3u8?app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd
+#EXTINF:-1,TEVE 2
+https://demiroren.daioncdn.net/teve2/teve2_1080p.m3u8?app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd
+#EXTINF:-1,TEVE 2
+https://teve2.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
+#EXTINF:-1,TEVE 2
+https://media.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
+#EXTINF:-1,TEVE 2
+http://stream.tvcdn.net/eglence/teve2.m3u8
+#EXTINF:-1,TEVE 2 (backup)
+https://demiroren.daioncdn.net/teve2/teve2.m3u8?app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd
+#EXTINF:-1,TGRT BELGESEL
+https://canli.haber365.com.tr/tr/tgrtbelgesel/index.m3u8
+#EXTINF:-1,TGRT BELGESEL
+http://canli.haber365.com.tr/tr/tgrtbelgesel/index.m3u8
+#EXTINF:-1,TGRT Belgesel TV (576p) [Not 24/7]
+https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8
+#EXTINF:-1,TGRT EU
+https://bozztv.com/inim03/live1/tgrteu/playlist.m3u8
+#EXTINF:-1,TLC
+https://dogus-live.daioncdn.net/tlc/tlc_360p.m3u8
+#EXTINF:-1,TLC
+http://hw1.jemtv.com/app/tlchd/playlist.m3u8
+#EXTINF:-1,TLC
+http://stream.tvcdn.net/eglence/tlc.m3u8
+#EXTINF:-1,TLC SD
+https://dogus-live.daioncdn.net/tlc/playlist.m3u8
+#EXTINF:-1,TLC TR
+https://dogus-live.daioncdn.net/tlc/tlc.m3u8
+#EXTINF:-1,TLC TR
+https://tlc.blutv.com/blutv_tlc_live/live.m3u8
+#EXTINF:-1,TLC TR
+http://dygvideo.dygdigital.com/live/hls/tlctvdai?m3u8
+#EXTINF:-1,TLC TR (backup)
+https://dogus.daioncdn.net/tlc/tlc.m3u8?app=1aca0aa1-06e3-41ff-a8e5-38d7df475469
+#EXTINF:-1,TLC Türkiye
+https://dogus-live.daioncdn.net/tlc/tlc_720p.m3u8
+#EXTINF:-1,TR: TRT COCUK HD
+https://tv-trtcocuk.live.trt.com.tr/master.m3u8
+#EXTINF:-1,TR24 TV (720p) [Not 24/7]
+https://tv.ensonhaber.com/tv24/tv24.m3u8
+#EXTINF:-1,TRT 1
+https://tv-trt1-dai.medya.trt.com.tr/master_2.m3u8
+#EXTINF:-1,TRT 1 HD
+https://trt1.blutv.com/blutv_trt1_live/live.m3u8
+#EXTINF:-1,TRT 2
+http://hw1.jemtv.com/app/trt2/playlist.m3u8
+#EXTINF:-1,TRT 2
+http://stream.tvcdn.net/eglence/trt-2.m3u8
+#EXTINF:-1,TRT Arabi
+https://tv-trtarabi.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TRT ARABI HD
+http://tv-trtarabi.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TRT ARABIC
+https://tv-trtarabi.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TRT ARABIC
+https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT AVAZ
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TRT BELGESEL
+http://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT BELGESEL
+http://tv-trtbelgesel.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TRT BELGESEL
+https://trtbelgesel.blutv.com/blutv_trtbelgesel2/live.m3u8
+#EXTINF:-1,TRT BELGESEL
+http://stream.tvcdn.net/belgesel/trt-belgesel.m3u8
+#EXTINF:-1,TRT Belgesel (720p)
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT BELGESEL (backup)
+https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT BELGESEL (backup)
+https://d2xwn494f2lep.cloudfront.net/v1/master/80dbfc318ab6b980679b32095ba497236de6d2f9/TRT-Belgesel/master.m3u8
+#EXTINF:-1,TRT BELGESEL (backup)
+http://tv-trtbelgesel.live.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT BELGESEL HD
+http://tv-trtbelgesel.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TRT BELGESEL HD
+https://tv-trtbelgesel.live.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT COCUK
+http://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TRT COCUK
+http://tv-trtcocuk.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TRT COCUK
+https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TRT COCUK
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT Çocuk
+https://tv-trtcocuk.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TRT ÇOCUK
+https://trtcocuk.blutv.com/blutv_trtcocuk/live.m3u8
+#EXTINF:-1,TRT DIYANET COCUK
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TRT DİYANET ÇOCUK
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT DİYANET ÇOCUK
+https://trtcocukdiyanet.blutv.com/blutv_trtcocukdiyanet/live.m3u8
+#EXTINF:-1,TRT EBA TV
+https://ebao.blutv.com/blutv_ebao2/live.m3u8
+#EXTINF:-1,TRT HABER
+http://hw1.jemtv.com/app/trthaber/playlist.m3u8
+#EXTINF:-1,TRT KURDI
+http://tv-trtkurdi.medya.trt.com.tr/master_360.m3u8
+#EXTINF:-1,TRT Kurdî (720p)
+https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT Kürdi
+https://tv-trtkurdi.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TRT MUZIK
+http://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TRT MÜZIK
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT SPOR
+https://trtspor.blutv.com/blutv_trtspor/live.m3u8
+#EXTINF:-1,TRT SPOR
+http://hw1.jemtv.com/app/trtspor/playlist.m3u8
+#EXTINF:-1,TRT SPOR YILDIZ
+http://stream.tvcdn.net/spor/trt-spor-yildiz.m3u8
+#EXTINF:-1,TRT SPOR2 YILDIZ
+https://trtsporyildiz.blutv.com/blutv_trtsporyildiz/live.m3u8
+#EXTINF:-1,TRT TURK
+http://tv-trtturk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TRT TURK
+https://tv-trtturk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT WORLD
+http://tv-trtworld.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TV 4
+https://tv4.blutv.com/blutv_tv4/live.m3u8
+#EXTINF:-1,TV 8
+https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788
+#EXTINF:-1,TV 8
+https://tv8.daioncdn.net/tv8/tv8_1080p.m3u8?app=tv8_web&ce=3
+#EXTINF:-1,TV 8.5
+http://50.7.218.122:8080/tv85/index.m3u8
+#EXTINF:-1,TV 8.5
+http://hw1.jemtv.com/app/tv85/playlist.m3u8
+#EXTINF:-1,TV 100
+https://tv100.blutv.com/blutv_tv100_live/live.m3u8
+#EXTINF:-1,TV 100 EKONOMI
+http://livestream.zazerconer.workers.dev/channel/UCndsdUW_oPLqpQJY9J8oIRg.m3u8
+#EXTINF:-1,TV NET
+https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
+#EXTINF:-1,TV4
+https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
+#EXTINF:-1,TV4 HD Türkiye
+https://turkmedya-live.ercdn.net/tv4/tv4_720p.m3u8
+#EXTINF:-1,TV8
+http://hw1.jemtv.com/app/tv8/playlist.m3u8
+#EXTINF:-1,TV8 (backup)
+https://bozztv.com/inim03/live1/tv8tv/playlist.m3u8
+#EXTINF:-1,TV100
+http://tv100dvr.blutv.com/blutv_tv1002_dvr/live_720p2000000kbps/index.m3u8
+#EXTINF:-1,TVnet
+https://mn-nl.mncdn.com/tvnet/tvnet/chunklist.m3u8
+#EXTINF:-1,ULKE TV
+https://ulketv.blutv.com/blutv_ulketv2/live_720p2000000kbps/index.m3u8
+#EXTINF:-1,WOMAN KADIN TV
+https://embedlp.b-cdn.net/womantv.m3u8
